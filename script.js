@@ -193,3 +193,29 @@
     });
   }
 })();
+
+/* Animations au défilement */
+(function () {
+  var root = document.documentElement;
+  var top = document.querySelector('.top');
+  function onScroll() { if (top) top.classList.toggle('is-scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  var groups = ['.sec__head > *', '.idx__g', '.steps__i', '.pill', '.trio > *', '.split__text > *', '.split__media', '.gal__b', '.vals > *', '.faq__item', '.cta__in > *', '.fld', '.foot__grid > *', '.sec__lead', '.contact__col'];
+  var els = [];
+  groups.forEach(function (sel) {
+    var parents = [];
+    document.querySelectorAll(sel).forEach(function (el) {
+      if (el.closest('.hero') || el.closest('.pagehead')) return;
+      var p = el.parentNode, i = parents.indexOf(p);
+      if (i < 0) { parents.push(p); i = parents.length - 1; el.__n = 0; p.__c = 0; }
+      el.style.setProperty('--i', Math.min(p.__c || 0, 5)); p.__c = (p.__c || 0) + 1;
+      el.setAttribute('data-rv', ''); els.push(el);
+    });
+  });
+  root.classList.add('js');
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  els.forEach(function (el) { io.observe(el); });
+})();
