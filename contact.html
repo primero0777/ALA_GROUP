@@ -1,394 +1,112 @@
 <!DOCTYPE html>
 <html lang="fr" data-theme="light">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Contactez ARCHIRAM BUILDING — Cabinet d'architecture à Lomé, Togo. WhatsApp, email, formulaire de contact et localisation.">
-  <title>Contact — ARCHIRAM BUILDING</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Oswald:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
-  <!-- Favicons — tous navigateurs -->
-  <link rel="icon" type="image/png" sizes="32x32"  href="assets/LOGO Archi.png">
-  <link rel="icon" type="image/png" sizes="16x16"  href="assets/LOGO Archi.png">
-  <link rel="icon" type="image/png" sizes="96x96"  href="assets/LOGO Archi.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/LOGO Archi.png">
-  <link rel="apple-touch-icon" sizes="180x180"     href="assets/LOGO Archi.png">
-  <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#141414">
-  <meta name="msapplication-TileColor" content="#141414">
-  <meta name="msapplication-TileImage" content="assets/LOGO Archi.png">
-  <meta name="msapplication-config" content="none">
-  <style>
-    /* Navbar — fond clair : afficher immédiatement le style scrollé */
-    #navbar {
-      background: var(--surface-2);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid var(--border);
-      box-shadow: var(--sh-sm);
-    }
-    #navbar .nav-logo { color: var(--text); }
-    #navbar .nav-link { color: var(--text-2); }
-    #navbar .nav-link:hover { color: var(--gold); }
-    #navbar .lang-btn, #navbar .theme-btn { color: var(--text-2); }
-    #navbar .hamburger span { background: var(--text); }
-
-    /* Contact page specific */
-    .contact-page-hero {
-      background: linear-gradient(135deg, var(--bg-2) 0%, var(--bg) 100%);
-      padding: calc(var(--nav-h) + 3.5rem) 0 3rem;
-      border-bottom: 1px solid var(--border);
-    }
-    .contact-page-hero .page-h1 { color: var(--text); }
-    .contact-page-hero .breadcrumb a,
-    .contact-page-hero .breadcrumb .sep { color: var(--text-3); }
-    .contact-page-hero .breadcrumb .cur { color: var(--gold); }
-    .contact-page-hero .page-sub { color: var(--text-3); }
-
-    [data-theme="dark"] .contact-page-hero {
-      background: linear-gradient(135deg, var(--bg-2) 0%, var(--bg) 100%);
-    }
-
-    /* Info cards */
-    .cinfo-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; margin-bottom: 4rem; }
-    .cinfo-card {
-      padding: 2rem; background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius); text-align: center; transition: all .4s var(--ease);
-    }
-    .cinfo-card:hover { border-color: var(--gold); transform: translateY(-4px); box-shadow: var(--sh-md); }
-    .cinfo-icon {
-      width: 56px; height: 56px; border-radius: 50%; background: var(--gold-light);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--gold); font-size: 1.375rem; margin: 0 auto 1.25rem;
-      transition: all .3s;
-    }
-    .cinfo-card:hover .cinfo-icon { background: var(--gold); color: var(--navy); }
-    .cinfo-card h4 { font-family: var(--font-d); font-size: 1.25rem; font-weight: 400; color: var(--text); margin-bottom: .5rem; }
-    .cinfo-card a, .cinfo-card p { font-size: .9375rem; color: var(--text-3); transition: color .3s; display: block; line-height: 1.6; }
-    .cinfo-card a:hover { color: var(--gold); }
-
-    /* Hours */
-    .hours-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
-    .hour-row { display: flex; justify-content: space-between; font-size: .8125rem; padding: .375rem 0; border-bottom: 1px solid var(--border-2); }
-    .hour-day { color: var(--text-2); font-weight: 500; }
-    .hour-time { color: var(--text-3); }
-    .hour-closed { color: #e74c3c; }
-
-    @media (max-width: 768px) {
-      .cinfo-grid { grid-template-columns: 1fr; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Contact | ARCHIRAM BUILDING">Contact | ARCHIRAM BUILDING</title>
+<meta name="description" content="Contactez ARCHIRAM BUILDING à Avedji Wessomé, Lomé : WhatsApp, email et horaires d&#x27;ouverture." data-en-content="Contact ARCHIRAM BUILDING in Avedji Wessomé, Lomé: WhatsApp, email and opening hours.">
+<meta name="theme-color" content="#F1F2EE">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact | ARCHIRAM BUILDING">
+<meta property="og:description" content="Contactez ARCHIRAM BUILDING à Avedji Wessomé, Lomé : WhatsApp, email et horaires d&#x27;ouverture.">
+<meta property="og:image" content="https://alabuilding.com/assets/img/immeuble-facade-large.webp">
+<meta property="og:url" content="https://alabuilding.com/contact.html">
+<link rel="icon" type="image/png" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('ala-theme');document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}</script>
 </head>
 <body>
-
-<script>
-window.PAGE_LANG = {
-  fr: {
-    nav_home:'Accueil', nav_services:'Services', nav_projects:'Projets', nav_about:'À Propos', nav_contact:'Contact', nav_cta:'Devis gratuit',
-    ph_title:'Nous <em>Contacter</em>',
-    ph_sub:'Notre équipe est disponible du lundi au samedi pour répondre à toutes vos questions et discuter de vos projets.',
-    ci1_title:'Adresse', ci1_val:'Avedji Wessomé\nLomé, Togo',
-    ci2_title:'WhatsApp & Tél.', ci2_val:'+228 98 06 77 44',
-    ci3_title:'Email', ci3_val:'binaeltoudeka@gmail.com\narchi.hiram@outlook.fr',
-    form_tag:'Formulaire', form_title:'Envoyez-nous\nun message',
-    form_sub:'Remplissez le formulaire ci-dessous. Votre message sera envoyé directement sur notre WhatsApp.',
-    f_name:'Nom complet *', f_phone:'Téléphone *', f_email:'Email',
-    f_type:'Type de projet *', f_type_ph:'Sélectionnez un type',
-    f_t1:'Architecture', f_t2:'Construction', f_t3:'Design intérieur',
-    f_t4:'Rénovation', f_t5:'Ingénierie', f_t6:'Autre',
-    f_msg:'Message *', f_submit:'Envoyer via WhatsApp',
-    map_tag:'Localisation', map_title:'Retrouvez-nous',
-    hours_tag:'Horaires',
-    faq_tag:'FAQ', faq_title:'Questions fréquentes'
-  },
-  en: {
-    nav_home:'Home', nav_services:'Services', nav_projects:'Projects', nav_about:'About', nav_contact:'Contact', nav_cta:'Free Quote',
-    ph_title:'<em>Contact</em> Us',
-    ph_sub:'Our team is available Monday to Saturday to answer all your questions and discuss your projects.',
-    ci1_title:'Address', ci1_val:'Avedji Wessomé\nLomé, Togo',
-    ci2_title:'WhatsApp & Phone', ci2_val:'+228 98 06 77 44',
-    ci3_title:'Email', ci3_val:'binaeltoudeka@gmail.com\narchi.hiram@outlook.fr',
-    form_tag:'Form', form_title:'Send us\na message',
-    form_sub:'Fill in the form below. Your message will be sent directly to our WhatsApp.',
-    f_name:'Full name *', f_phone:'Phone *', f_email:'Email',
-    f_type:'Project type *', f_type_ph:'Select a type',
-    f_t1:'Architecture', f_t2:'Construction', f_t3:'Interior design',
-    f_t4:'Renovation', f_t5:'Engineering', f_t6:'Other',
-    f_msg:'Message *', f_submit:'Send via WhatsApp',
-    map_tag:'Location', map_title:'Find us',
-    hours_tag:'Opening hours',
-    faq_tag:'FAQ', faq_title:'Frequently asked questions'
-  }
-};
-</script>
-
-<!-- Navbar -->
-<nav id="navbar">
-  <div class="nav-container">
-    <a href="index.html" class="nav-logo"><img src="assets/LOGO Archi.png" alt="ARCHIRAM BUILDING"></a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="index.html" class="nav-link" data-i18n="nav_home">Accueil</a></li>
-      <li><a href="services.html" class="nav-link" data-i18n="nav_services">Services</a></li>
-      <li><a href="projects.html" class="nav-link" data-i18n="nav_projects">Projets</a></li>
-      <li><a href="about.html" class="nav-link" data-i18n="nav_about">À Propos</a></li>
-      <li><a href="contact.html" class="nav-link active" data-i18n="nav_contact">Contact</a></li>
-    </ul>
-    <div class="nav-actions">
-      <button class="lang-btn" id="langToggle"><span id="langLabel">EN</span></button>
-      <button class="theme-btn" id="themeToggle"><i class="fas fa-moon" id="themeIcon"></i></button>
-      <a href="devis.html" class="nav-cta" data-i18n="nav_cta">Devis gratuit</a>
-      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
-    </div>
-  </div>
-</nav>
-
-<!-- Hero -->
-<section class="contact-page-hero">
-  <div class="container">
-    <nav class="breadcrumb" aria-label="Fil d'Ariane">
-      <a href="index.html">Accueil</a>
-      <span class="sep"><i class="fas fa-chevron-right"></i></span>
-      <span class="cur" data-i18n="nav_contact">Contact</span>
+<a class="skip" href="#main" data-en="Skip to content">Aller au contenu</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol><symbol id="i-whatsapp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-5A9 9 0 1 1 8 19.4z"/><path d="M9 9.5c.5 2 2.5 4 5 5"/></symbol><symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></symbol></defs></svg>
+<header class="top" id="top">
+  <div class="top__bar wrap">
+    <a class="brand" href="index.html" aria-label="ARCHIRAM BUILDING">
+      <img class="brand__img brand__img--light" src="assets/logo.png" width="600" height="230" alt="ARCHIRAM BUILDING">
+      <img class="brand__img brand__img--dark" src="assets/logo-on-dark.png" width="600" height="230" alt="" aria-hidden="true">
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale" data-en-aria-label="Main navigation">
+      <ul class="nav__list"><li><a href="index.html" data-en="Home">Accueil</a></li><li><a href="services.html" data-en="Services">Services</a></li><li><a href="projects.html" data-en="Projects">Réalisations</a></li><li><a href="about.html" data-en="About">À propos</a></li><li><a href="contact.html" aria-current="page" data-en="Contact">Contact</a></li><li class="nav__devis"><a href="devis.html" data-en="Free quote">Devis gratuit</a></li></ul>
     </nav>
-    <h1 class="page-h1" data-i18n="ph_title">Nous <em>Contacter</em></h1>
-    <p class="page-sub" data-i18n="ph_sub">Notre équipe est disponible du lundi au samedi pour répondre à toutes vos questions.</p>
-  </div>
-</section>
-
-<!-- Info Cards -->
-<section class="section">
-  <div class="container">
-    <div class="cinfo-grid">
-      <div class="cinfo-card reveal">
-        <div class="cinfo-icon"><i class="fas fa-map-marker-alt"></i></div>
-        <h4 data-i18n="ci1_title">Adresse</h4>
-        <p>Avedji Wessomé<br>Lomé, Togo</p>
-      </div>
-      <div class="cinfo-card reveal" style="--di:100ms">
-        <div class="cinfo-icon"><i class="fab fa-whatsapp"></i></div>
-        <h4 data-i18n="ci2_title">WhatsApp &amp; Tél.</h4>
-        <a href="https://wa.me/22898067744" target="_blank" rel="noopener">+228 98 06 77 44</a>
-      </div>
-      <div class="cinfo-card reveal" style="--di:200ms">
-        <div class="cinfo-icon"><i class="fas fa-envelope"></i></div>
-        <h4 data-i18n="ci3_title">Email</h4>
-        <a href="mailto:binaeltoudeka@gmail.com">binaeltoudeka@gmail.com</a>
-        <a href="mailto:archi.hiram@outlook.fr" style="display:block;margin-top:.25rem">archi.hiram@outlook.fr</a>
-      </div>
-    </div>
-
-    <!-- Form + Side info -->
-    <div class="contact-page-grid">
-      <!-- Left: form -->
-      <div class="reveal">
-        <p class="sec-tag" data-i18n="form_tag">Formulaire</p>
-        <h2 class="sec-title" data-i18n="form_title">Envoyez-nous<br>un message</h2>
-        <p style="font-size:.9375rem;color:var(--text-3);margin-bottom:2rem;line-height:1.75" data-i18n="form_sub">Remplissez le formulaire. Votre message sera envoyé directement sur notre WhatsApp.</p>
-
-        <form id="contactForm" class="contact-form" novalidate>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="f-name" data-i18n="f_name">Nom complet *</label>
-              <input type="text" id="f-name" name="name" required autocomplete="name" placeholder="Votre nom">
-            </div>
-            <div class="form-group">
-              <label for="f-phone" data-i18n="f_phone">Téléphone *</label>
-              <input type="tel" id="f-phone" name="phone" required autocomplete="tel" placeholder="+228 XX XX XX XX">
-            </div>
-          </div>
-          <div class="form-group">
-            <label for="f-email" data-i18n="f_email">Email</label>
-            <input type="email" id="f-email" name="email" autocomplete="email" placeholder="votre@email.com">
-          </div>
-          <div class="form-group">
-            <label for="f-type" data-i18n="f_type">Type de projet *</label>
-            <select id="f-type" name="type" required>
-              <option value="" data-i18n="f_type_ph">Sélectionnez un type</option>
-              <option value="Architecture" data-i18n="f_t1">Architecture</option>
-              <option value="Construction" data-i18n="f_t2">Construction</option>
-              <option value="Design intérieur" data-i18n="f_t3">Design intérieur</option>
-              <option value="Rénovation" data-i18n="f_t4">Rénovation</option>
-              <option value="Ingénierie" data-i18n="f_t5">Ingénierie</option>
-              <option value="Autre" data-i18n="f_t6">Autre</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="f-msg" data-i18n="f_msg">Message *</label>
-            <textarea id="f-msg" name="message" required rows="5" placeholder="Décrivez votre projet..."></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">
-            <i class="fab fa-whatsapp"></i>
-            <span data-i18n="f_submit">Envoyer via WhatsApp</span>
-          </button>
-        </form>
-      </div>
-
-      <!-- Right: hours + social -->
-      <div class="reveal" style="--di:100ms">
-        <p class="sec-tag" data-i18n="hours_tag">Horaires</p>
-        <h2 class="sec-title" style="font-size:1.75rem;margin-bottom:1.5rem">Nos horaires<br>d'ouverture</h2>
-        <div class="hours-grid" style="margin-bottom:2.5rem">
-          <div>
-            <div class="hour-row"><span class="hour-day">Lundi</span><span class="hour-time">08h — 18h</span></div>
-            <div class="hour-row"><span class="hour-day">Mardi</span><span class="hour-time">08h — 18h</span></div>
-            <div class="hour-row"><span class="hour-day">Mercredi</span><span class="hour-time">08h — 18h</span></div>
-            <div class="hour-row"><span class="hour-day">Jeudi</span><span class="hour-time">08h — 18h</span></div>
-          </div>
-          <div>
-            <div class="hour-row"><span class="hour-day">Vendredi</span><span class="hour-time">08h — 17h</span></div>
-            <div class="hour-row"><span class="hour-day">Samedi</span><span class="hour-time">09h — 14h</span></div>
-            <div class="hour-row"><span class="hour-day">Dimanche</span><span class="hour-closed">Fermé</span></div>
-          </div>
-        </div>
-
-        <p class="sec-tag">Suivez-nous</p>
-        <h3 style="font-family:var(--font-d);font-size:1.5rem;font-weight:400;color:var(--text);margin-bottom:1.25rem">Nos réseaux sociaux</h3>
-        <div style="display:flex;flex-direction:column;gap:.75rem">
-          <a href="#" style="display:flex;align-items:center;gap:.875rem;padding:1rem 1.25rem;background:var(--surface);border:1px solid var(--border);border-radius:8px;color:var(--text);transition:all .3s" onmouseenter="this.style.borderColor='var(--gold)'" onmouseleave="this.style.borderColor='var(--border)'">
-            <i class="fab fa-instagram" style="color:#E1306C;font-size:1.25rem;width:24px"></i>
-            <span style="font-size:.875rem;font-weight:500">@alabuilding.tg</span>
-          </a>
-          <a href="#" style="display:flex;align-items:center;gap:.875rem;padding:1rem 1.25rem;background:var(--surface);border:1px solid var(--border);border-radius:8px;color:var(--text);transition:all .3s" onmouseenter="this.style.borderColor='var(--gold)'" onmouseleave="this.style.borderColor='var(--border)'">
-            <i class="fab fa-facebook-f" style="color:#1877F2;font-size:1.25rem;width:24px"></i>
-            <span style="font-size:.875rem;font-weight:500">ARCHIRAM BUILDING Togo</span>
-          </a>
-          <a href="https://wa.me/22898067744" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:.875rem;padding:1rem 1.25rem;background:var(--surface);border:1px solid var(--border);border-radius:8px;color:var(--text);transition:all .3s" onmouseenter="this.style.borderColor='var(--gold)'" onmouseleave="this.style.borderColor='var(--border)'">
-            <i class="fab fa-whatsapp" style="color:#25D366;font-size:1.25rem;width:24px"></i>
-            <span style="font-size:.875rem;font-weight:500">+228 98 06 77 44</span>
-          </a>
-        </div>
-      </div>
+    <div class="top__tools">
+      <button class="tool" id="langBtn" type="button" aria-label="Changer de langue" data-en-aria-label="Switch language"><span id="langLabel">EN</span></button>
+      <button class="tool" id="themeBtn" type="button" aria-label="Changer de thème" data-en-aria-label="Switch theme"><svg class="ico ico--moon" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg><svg class="ico ico--sun" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg></button>
+      <a class="btn btn--accent top__cta" href="devis.html" data-en="Free quote">Devis gratuit</a>
+      <button class="tool tool--menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-en-aria-label="Menu"><svg class="ico ico--open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="ico ico--close" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button>
     </div>
   </div>
-</section>
-
-<!-- Map -->
-<section class="section section-alt">
-  <div class="container">
-    <div class="sec-header reveal">
-      <p class="sec-tag" data-i18n="map_tag">Localisation</p>
-      <h2 class="sec-title" data-i18n="map_title">Retrouvez-nous</h2>
-    </div>
-    <div class="map-wrap reveal">
-      <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d1.2312636147657986!3d6.13748549540982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1023e1c113185419%3A0x3a5c4b6b3b3b3b3b!2sLom%C3%A9%2C%20Togo!5e0!3m2!1sfr!2sfr!4v1699000000000!5m2!1sfr!2sfr"
-        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-        title="ARCHIRAM BUILDING — Lomé, Togo">
-      </iframe>
-    </div>
+</header>
+<main id="main">
+<section class="phead">
+  <div class="wrap phead__in">
+    <h1 class="phead__h" data-en="Contact">Contact</h1>
+    <p class="phead__lead" data-en="Write to us: your message goes straight to our WhatsApp. We reply Monday to Saturday.">Écrivez-nous : votre message arrive directement sur notre WhatsApp. Nous répondons du lundi au samedi.</p>
   </div>
 </section>
-
-<!-- FAQ -->
-<section class="section">
-  <div class="container">
-    <div class="sec-header reveal">
-      <p class="sec-tag" data-i18n="faq_tag">FAQ</p>
-      <h2 class="sec-title" data-i18n="faq_title">Questions fréquentes</h2>
-    </div>
-    <div class="faq-list reveal" id="faqContact"></div>
+<section class="sec"><div class="wrap contact">
+  <div class="contact__form">
+    <h2 class="h2" data-en="Send us a message">Envoyez-nous un message</h2>
+    <form id="contactForm" novalidate>
+      <div class="fld"><label for="c-name"><span data-en="Full name">Nom complet</span> <abbr title="obligatoire" data-en-title="required">*</abbr></label><input id="c-name" name="name" type="text" required autocomplete="name"><p class="fld__err" id="c-name-err" role="alert"></p></div>
+      <div class="fld-row">
+        <div class="fld"><label for="c-phone"><span data-en="Phone">Téléphone</span> <abbr title="obligatoire" data-en-title="required">*</abbr></label><input id="c-phone" name="phone" type="tel" required autocomplete="tel"><p class="fld__err" id="c-phone-err" role="alert"></p></div>
+        <div class="fld"><label for="c-email"><span data-en="Email">Email</span></label><input id="c-email" name="email" type="email" autocomplete="email"><p class="fld__err" id="c-email-err" role="alert"></p></div>
+      </div>
+      <div class="fld"><label for="c-type"><span data-en="Project type">Type de projet</span> <abbr title="obligatoire" data-en-title="required">*</abbr></label>
+        <select id="c-type" name="type" required><option value="" data-en="Choose a type">Choisir un type</option><option value="Architecture" data-en="Architecture">Architecture</option><option value="Construction écologique" data-en="Ecological construction">Construction écologique</option><option value="Architecture intérieure" data-en="Interior architecture">Architecture intérieure</option><option value="Ingénierie BTP" data-en="Civil engineering">Ingénierie BTP</option><option value="Finitions et décoration" data-en="Finishing and decoration">Finitions et décoration</option><option value="Art écologique et upcycling" data-en="Eco art and upcycling">Art écologique et upcycling</option><option value="Location de matériaux" data-en="Equipment rental">Location de matériaux</option><option value="Finitions ERP" data-en="ERP finishing">Finitions ERP</option><option value="Travaux et systèmes techniques" data-en="Technical works and systems">Travaux et systèmes techniques</option><option value="Autre" data-en="Other">Autre</option></select><p class="fld__err" id="c-type-err" role="alert"></p></div>
+      <div class="fld"><label for="c-msg"><span data-en="Message">Message</span> <abbr title="obligatoire" data-en-title="required">*</abbr></label>
+        <textarea id="c-msg" name="message" rows="5" required></textarea><p class="fld__err" id="c-msg-err" role="alert"></p></div>
+      <button class="btn btn--accent" type="submit" id="contactSend"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg><span data-en="Send on WhatsApp">Envoyer sur WhatsApp</span></button>
+      <p class="fld__hint" data-en="WhatsApp opens with your message ready to send. Nothing is stored on this site.">WhatsApp s'ouvre avec votre message prêt à envoyer. Rien n'est enregistré sur ce site.</p>
+    </form>
   </div>
-</section>
-
-<!-- Footer -->
-<footer id="footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <p class="footer-logo"><img src="assets/LOGO Archi.png" alt="ARCHIRAM BUILDING"></p>
-        <p class="footer-tag">Architecture. Construction. Excellence.</p>
-        <p class="footer-addr">Avedji Wessomé, Lomé, Togo</p>
-      </div>
-      <div class="footer-col">
-        <p class="footer-heading">Navigation</p>
-        <ul>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="projects.html">Projets</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <p class="footer-heading">Services</p>
-        <ul>
-          <li><a href="devis.html">Architecture</a></li>
-          <li><a href="devis.html">Construction Écologique</a></li>
-          <li><a href="devis.html">Ingénierie BTP</a></li>
-          <li><a href="devis.html">Art Éco &amp; Upcycling</a></li>
-          <li><a href="devis.html">Location Matériaux</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <p class="footer-heading">Contact</p>
-        <a href="https://wa.me/22898067744" class="footer-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> +228 98 06 77 44</a>
-        <a href="mailto:binaeltoudeka@gmail.com" class="footer-email">binaeltoudeka@gmail.com</a>
-        <a href="mailto:archi.hiram@outlook.fr" class="footer-email">archi.hiram@outlook.fr</a>
-      </div>
+  <aside class="contact__info">
+    <h2 class="h3" data-en="Details">Coordonnées</h2>
+    <ul class="clist">
+      <li><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg><span>Avedji Wessomé, Lomé, Togo</span></li>
+      <li><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg><a href="https://wa.me/22898067744" target="_blank" rel="noopener">+228 98 06 77 44</a></li>
+      <li><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg><span><a href="mailto:binaeltoudeka@gmail.com">binaeltoudeka@gmail.com</a><br><a href="mailto:archi.hiram@outlook.fr">archi.hiram@outlook.fr</a></span></li>
+      <li><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg><a href="https://instagram.com/alabuilding.tg" target="_blank" rel="noopener">@alabuilding.tg</a></li>
+    </ul>
+    <p><a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&query=Avedji+Wess%C3%B4m%C3%A9+Lom%C3%A9+Togo" target="_blank" rel="noopener" data-en="Open in Google Maps">Ouvrir dans Google Maps</a></p>
+    <h2 class="h3 mt" data-en="Opening hours">Horaires</h2>
+    <table class="hours"><tbody><tr><th scope="row" data-en="Monday">Lundi</th><td data-en="8am to 6pm">8h à 18h</td></tr><tr><th scope="row" data-en="Tuesday">Mardi</th><td data-en="8am to 6pm">8h à 18h</td></tr><tr><th scope="row" data-en="Wednesday">Mercredi</th><td data-en="8am to 6pm">8h à 18h</td></tr><tr><th scope="row" data-en="Thursday">Jeudi</th><td data-en="8am to 6pm">8h à 18h</td></tr><tr><th scope="row" data-en="Friday">Vendredi</th><td data-en="8am to 5pm">8h à 17h</td></tr><tr><th scope="row" data-en="Saturday">Samedi</th><td data-en="9am to 2pm">9h à 14h</td></tr><tr><th scope="row" data-en="Sunday">Dimanche</th><td data-en="Closed">Fermé</td></tr></tbody></table>
+  </aside>
+</div></section>
+<section class="sec sec--tint"><div class="wrap">
+  <div class="sec__head"><h2 class="h2" data-en="Frequently asked questions">Questions fréquentes</h2></div>
+  <div class="faq"><details class="faq__item"><summary><span data-en="How long until I get a reply?">Combien de temps pour recevoir une réponse ?</span><svg class="ico faq__ico" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><p data-en="We reply within 24 business hours. For urgent matters, write to us directly on WhatsApp.">Nous répondons dans un délai de 24 heures ouvrables. Pour une urgence, écrivez-nous directement sur WhatsApp.</p></details><details class="faq__item"><summary><span data-en="Is the initial consultation free?">La consultation initiale est-elle gratuite ?</span><svg class="ico faq__ico" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><p data-en="Yes, it is free and without obligation. It lasts about 45 minutes and lets us define the outlines of your project together.">Oui, elle est gratuite et sans engagement. Elle dure environ 45 minutes et permet de définir ensemble les contours de votre projet.</p></details><details class="faq__item"><summary><span data-en="Can I visit your completed projects?">Puis-je visiter vos réalisations ?</span><svg class="ico faq__ico" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><p data-en="Yes, by appointment and with the owners&#x27; consent. Contact us to schedule a visit.">Oui, sur rendez-vous et avec l'accord des propriétaires. Contactez-nous pour planifier une visite.</p></details><details class="faq__item"><summary><span data-en="Do you work within a set budget?">Travaillez-vous avec un budget défini à l'avance ?</span><svg class="ico faq__ico" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><p data-en="Yes. We adapt our proposals to your budget and prefer to present several scenarios.">Oui. Nous adaptons nos propositions à votre budget et préférons vous présenter plusieurs scénarios.</p></details><details class="faq__item"><summary><span data-en="What happens after handover?">Comment se passe le suivi après livraison ?</span><svg class="ico faq__ico" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><p data-en="A one-year completion warranty applies, and we remain available for any question or intervention.">Une garantie de parfait achèvement d'un an s'applique, et nous restons disponibles pour toute question ou intervention.</p></details></div>
+</div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <img class="brand__img brand__img--light" src="assets/logo.png" width="600" height="230" alt="ARCHIRAM BUILDING" loading="lazy">
+      <img class="brand__img brand__img--dark" src="assets/logo-on-dark.png" width="600" height="230" alt="" aria-hidden="true" loading="lazy">
+      <p data-en="Architecture, construction, interiors and technical systems in Lomé.">Architecture, construction, aménagement et systèmes techniques à Lomé.</p>
     </div>
-    <div class="footer-bottom">
-      <p>© 2026 ARCHIRAM BUILDING – Archiram Link Africa. Tous droits réservés.</p>
-      <div class="footer-links">
-        <a href="politique-confidentialite.html">Politique de confidentialité</a>
-      </div>
-      <div class="footer-social">
-        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-      </div>
+    <div><h2 class="foot__h" data-en="Pages">Pages</h2><ul class="foot__list"><li><a href="index.html" data-en="Home">Accueil</a></li><li><a href="services.html" data-en="Services">Services</a></li><li><a href="projects.html" data-en="Projects">Réalisations</a></li><li><a href="about.html" data-en="About">À propos</a></li><li><a href="contact.html" data-en="Contact">Contact</a></li><li><a href="devis.html" data-en="Free quote">Devis gratuit</a></li></ul></div>
+    <div><h2 class="foot__h" data-en="Services">Services</h2><ul class="foot__list"><li><a href="services.html#concevoir" data-en="Design and study">Concevoir et étudier</a></li><li><a href="services.html#construire" data-en="Build">Construire</a></li><li><a href="services.html#amenager" data-en="Fit out and decorate">Aménager et décorer</a></li><li><a href="services.html#equiper" data-en="Equip">Équiper</a></li></ul></div>
+    <div>
+      <h2 class="foot__h">Contact</h2>
+      <ul class="foot__list">
+        <li><a href="https://wa.me/22898067744" rel="noopener">+228 98 06 77 44</a></li>
+        <li><a href="mailto:binaeltoudeka@gmail.com">binaeltoudeka@gmail.com</a></li>
+        <li><a href="mailto:archi.hiram@outlook.fr">archi.hiram@outlook.fr</a></li>
+        <li><a href="https://instagram.com/alabuilding.tg" rel="noopener" target="_blank">@alabuilding.tg</a></li>
+        <li>Avedji Wessomé, Lomé, Togo</li>
+      </ul>
     </div>
+  </div>
+  <div class="wrap foot__legal">
+    <p>© 2026 ARCHIRAM BUILDING, Archiram Link Africa. <span data-en="All rights reserved.">Tous droits réservés.</span></p>
+    <a href="politique-confidentialite.html" data-en="Privacy policy">Politique de confidentialité</a>
   </div>
 </footer>
-
-<a href="https://wa.me/22898067744?text=Bonjour%20ARCHIRAM%20BUILDING%2C%20je%20voudrais%20vous%20contacter." class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
-  <i class="fab fa-whatsapp"></i>
-  <span class="wa-tip">Discutons sur WhatsApp</span>
-</a>
-<button id="back-top" aria-label="Retour en haut"><i class="fas fa-arrow-up"></i></button>
-
-<script src="script.js"></script>
-<script>
-const CONTACT_FAQ = {
-  fr: [
-    { q:'Combien de temps pour recevoir une réponse ?', a:'Nous répondons à tous les messages dans un délai de 24 heures ouvrables. Pour les urgences, contactez-nous directement via WhatsApp au +228 98 06 77 44.' },
-    { q:'La consultation initiale est-elle gratuite ?', a:'Oui, notre première consultation est entièrement gratuite et sans engagement. Elle dure environ 45 minutes et permet de définir ensemble les contours de votre projet.' },
-    { q:'Puis-je visiter vos réalisations ?', a:'Oui, sur rendez-vous, nous organisons des visites de certains projets terminés avec l\'accord des propriétaires. Contactez-nous pour planifier une visite.' },
-    { q:'Travaillez-vous avec un budget défini à l\'avance ?', a:'Absolument. Nous adaptons nos propositions architecturales et constructives à votre budget. Nous préférons vous présenter plusieurs scénarios pour que vous fassiez le meilleur choix.' },
-    { q:'Comment se passe le suivi après livraison ?', a:'Nous assurons une garantie de parfait achèvement d\'un an, et restons disponibles pour toute question ou intervention post-livraison. Votre satisfaction à long terme est notre priorité.' }
-  ],
-  en: [
-    { q:'How long to receive a reply?', a:'We respond to all messages within 24 business hours. For urgent matters, contact us directly via WhatsApp at +228 98 06 77 44.' },
-    { q:'Is the initial consultation free?', a:'Yes, our first consultation is completely free and without obligation. It lasts about 45 minutes and allows us to define the outlines of your project together.' },
-    { q:'Can I visit your completed projects?', a:'Yes, by appointment, we organise visits to selected completed projects with the owners\' consent. Contact us to schedule a visit.' },
-    { q:'Do you work within a pre-defined budget?', a:'Absolutely. We adapt our architectural and construction proposals to your budget. We prefer to present several scenarios so you can make the best choice.' },
-    { q:'How does post-delivery support work?', a:'We provide a one-year perfect completion warranty and remain available for any post-delivery question or intervention. Your long-term satisfaction is our priority.' }
-  ]
-};
-
-function renderFAQ() {
-  const lang = localStorage.getItem('ala-lang') || 'fr';
-  const items = CONTACT_FAQ[lang] || CONTACT_FAQ.fr;
-  const list = document.getElementById('faqContact');
-  list.innerHTML = items.map(item => `
-    <div class="faq-item">
-      <div class="faq-q"><span>${item.q}</span><span class="faq-icon"><i class="fas fa-plus"></i></span></div>
-      <div class="faq-a"><div class="faq-a-body">${item.a}</div></div>
-    </div>`).join('');
-  list.querySelectorAll('.faq-q').forEach(q => {
-    q.addEventListener('click', () => {
-      const item = q.parentElement;
-      const isOpen = item.classList.contains('open');
-      list.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
-      if (!isOpen) item.classList.add('open');
-    });
-  });
-}
-
-renderFAQ();
-document.getElementById('langToggle').addEventListener('click', () => setTimeout(renderFAQ, 50));
-</script>
+<a class="wa" href="https://wa.me/22898067744" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg><span data-en="Chat on WhatsApp">Écrire sur WhatsApp</span></a>
+<script src="script.js" defer></script>
 </body>
 </html>

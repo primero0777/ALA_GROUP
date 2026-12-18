@@ -1,530 +1,134 @@
 <!DOCTYPE html>
 <html lang="fr" data-theme="light">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Services ARCHIRAM BUILDING — Architecture, Construction, Design intérieur, Ingénierie, Finition et Promotion immobilière à Lomé, Togo.">
-  <title>Services — ARCHIRAM BUILDING</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Oswald:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
-  <!-- Favicons — tous navigateurs -->
-  <link rel="icon" type="image/png" sizes="32x32"  href="assets/LOGO Archi.png">
-  <link rel="icon" type="image/png" sizes="16x16"  href="assets/LOGO Archi.png">
-  <link rel="icon" type="image/png" sizes="96x96"  href="assets/LOGO Archi.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/LOGO Archi.png">
-  <link rel="apple-touch-icon" sizes="180x180"     href="assets/LOGO Archi.png">
-  <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#141414">
-  <meta name="msapplication-TileColor" content="#141414">
-  <meta name="msapplication-TileImage" content="assets/LOGO Archi.png">
-  <meta name="msapplication-config" content="none">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Services | ARCHIRAM BUILDING">Services | ARCHIRAM BUILDING</title>
+<meta name="description" content="Architecture, ingénierie BTP, construction écologique, aménagement intérieur, ascenseurs, informatique et courant faible à Lomé." data-en-content="Architecture, civil engineering, ecological construction, interior fit-out, elevators, IT and low-voltage systems in Lomé.">
+<meta name="theme-color" content="#F1F2EE">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Services | ARCHIRAM BUILDING">
+<meta property="og:description" content="Architecture, ingénierie BTP, construction écologique, aménagement intérieur, ascenseurs, informatique et courant faible à Lomé.">
+<meta property="og:image" content="https://alabuilding.com/assets/img/immeuble-facade-large.webp">
+<meta property="og:url" content="https://alabuilding.com/services.html">
+<link rel="icon" type="image/png" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('ala-theme');document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}</script>
 </head>
 <body>
-
-<!-- Translations for this page -->
-<script>
-window.PAGE_LANG = {
-  fr: {
-    nav_home:'Accueil', nav_services:'Services', nav_projects:'Projets', nav_about:'À Propos', nav_contact:'Contact', nav_cta:'Devis gratuit',
-    ph_title:'Nos <em>Services</em>', ph_sub:"Startup fondée en juillet 2024, ARCHIRAM BUILDING vous accompagne de l'ingénierie BTP à la construction écologique, en passant par l'architecture intérieure et l'art upcycling.",
-    why_tag:'Pourquoi ARCHIRAM', why_title:'L\'excellence\néco-responsable',
-    p1_title:'Expertise pluridisciplinaire', p1_desc:'Ingénierie BTP, construction écologique et architecture intérieure réunies sous un même toit pour des projets cohérents et performants.',
-    p2_title:'Matériaux durables', p2_desc:'Sélection rigoureuse de matériaux durables, biosourcés et éco-responsables pour des constructions de qualité respectueuses de l\'environnement.',
-    p3_title:'Livraison garantie', p3_desc:'Respect strict des délais et du budget convenus, avec suivi de chantier transparent et reporting régulier.',
-    proc_tag:'Notre Processus', proc_title:'Comment nous\ntravaillons',
-    proc1_title:'Consultation', proc1_desc:'Rencontre initiale pour comprendre votre projet, vos besoins et votre vision personnelle.',
-    proc2_title:'Conception', proc2_desc:'Élaboration des plans et propositions de design sur mesure adaptés à vos attentes.',
-    proc3_title:'Réalisation', proc3_desc:'Exécution rigoureuse des travaux avec suivi qualité à chaque étape du chantier.',
-    proc4_title:'Livraison', proc4_desc:'Remise des clés et accompagnement post-livraison pour votre satisfaction totale.',
-    faq_tag:'FAQ', faq_title:'Questions fréquentes',
-    cta_title:'Prêt à démarrer votre projet ?',
-    cta_sub:'Contactez-nous dès aujourd\'hui pour une consultation offerte sans engagement.',
-    cta_btn1:'Obtenir un devis gratuit', cta_btn2:'Nous appeler'
-  },
-  en: {
-    nav_home:'Home', nav_services:'Services', nav_projects:'Projects', nav_about:'About', nav_contact:'Contact', nav_cta:'Free Quote',
-    ph_title:'Our <em>Services</em>', ph_sub:'A startup founded in July 2024, ARCHIRAM BUILDING guides you through civil engineering, ecological construction, interior architecture and upcycling art.',
-    why_tag:'Why ARCHIRAM', why_title:'Eco-responsible\nexcellence',
-    p1_title:'Multidisciplinary expertise', p1_desc:'Civil engineering, ecological construction and interior architecture united under one roof for coherent, high-performance projects.',
-    p2_title:'Sustainable materials', p2_desc:'Rigorous selection of durable, bio-sourced and eco-responsible materials for quality constructions that respect the environment.',
-    p3_title:'Guaranteed delivery', p3_desc:'Strict adherence to agreed timelines and budgets, with transparent site monitoring and regular reporting.',
-    proc_tag:'Our Process', proc_title:'How we\nwork',
-    proc1_title:'Consultation', proc1_desc:'Initial meeting to understand your project, needs and personal vision.',
-    proc2_title:'Design', proc2_desc:'Development of bespoke plans and design proposals tailored to your expectations.',
-    proc3_title:'Construction', proc3_desc:'Rigorous execution of works with quality control at every stage of the build.',
-    proc4_title:'Handover', proc4_desc:'Key handover and post-delivery support for your complete satisfaction.',
-    faq_tag:'FAQ', faq_title:'Frequently asked questions',
-    cta_title:'Ready to start your project?',
-    cta_sub:'Contact us today for a free, no-obligation consultation.',
-    cta_btn1:'Get a free quote', cta_btn2:'Call us'
-  }
-};
-</script>
-
-<!-- Navbar -->
-<nav id="navbar">
-  <div class="nav-container">
-    <a href="index.html" class="nav-logo"><img src="assets/LOGO Archi.png" alt="ARCHIRAM BUILDING"></a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="index.html" class="nav-link" data-i18n="nav_home">Accueil</a></li>
-      <li><a href="services.html" class="nav-link active" data-i18n="nav_services">Services</a></li>
-      <li><a href="projects.html" class="nav-link" data-i18n="nav_projects">Projets</a></li>
-      <li><a href="about.html" class="nav-link" data-i18n="nav_about">À Propos</a></li>
-      <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact</a></li>
-    </ul>
-    <div class="nav-actions">
-      <button class="lang-btn" id="langToggle"><span id="langLabel">EN</span></button>
-      <button class="theme-btn" id="themeToggle"><i class="fas fa-moon" id="themeIcon"></i></button>
-      <a href="devis.html" class="nav-cta" data-i18n="nav_cta">Devis gratuit</a>
-      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+<a class="skip" href="#main" data-en="Skip to content">Aller au contenu</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol><symbol id="i-whatsapp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-5A9 9 0 1 1 8 19.4z"/><path d="M9 9.5c.5 2 2.5 4 5 5"/></symbol><symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></symbol></defs></svg>
+<header class="top" id="top">
+  <div class="top__bar wrap">
+    <a class="brand" href="index.html" aria-label="ARCHIRAM BUILDING">
+      <img class="brand__img brand__img--light" src="assets/logo.png" width="600" height="230" alt="ARCHIRAM BUILDING">
+      <img class="brand__img brand__img--dark" src="assets/logo-on-dark.png" width="600" height="230" alt="" aria-hidden="true">
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale" data-en-aria-label="Main navigation">
+      <ul class="nav__list"><li><a href="index.html" data-en="Home">Accueil</a></li><li><a href="services.html" aria-current="page" data-en="Services">Services</a></li><li><a href="projects.html" data-en="Projects">Réalisations</a></li><li><a href="about.html" data-en="About">À propos</a></li><li><a href="contact.html" data-en="Contact">Contact</a></li><li class="nav__devis"><a href="devis.html" data-en="Free quote">Devis gratuit</a></li></ul>
+    </nav>
+    <div class="top__tools">
+      <button class="tool" id="langBtn" type="button" aria-label="Changer de langue" data-en-aria-label="Switch language"><span id="langLabel">EN</span></button>
+      <button class="tool" id="themeBtn" type="button" aria-label="Changer de thème" data-en-aria-label="Switch theme"><svg class="ico ico--moon" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg><svg class="ico ico--sun" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg></button>
+      <a class="btn btn--accent top__cta" href="devis.html" data-en="Free quote">Devis gratuit</a>
+      <button class="tool tool--menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-en-aria-label="Menu"><svg class="ico ico--open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="ico ico--close" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button>
     </div>
   </div>
-</nav>
-
-<!-- Page Hero -->
-<section class="page-hero">
-  <div class="wrap">
-    <div class="page-hero-inner">
-      <nav class="breadcrumb" aria-label="Fil d'Ariane">
-        <a href="index.html">Accueil</a>
-        <span class="sep"><i class="fas fa-chevron-right"></i></span>
-        <span class="cur" data-i18n="nav_services">Services</span>
-      </nav>
-      <h1 class="page-h1" data-i18n="ph_title">Nos <em>Services</em></h1>
-      <p class="page-sub" data-i18n="ph_sub">De la conception architecturale à la livraison clé en main, ARCHIRAM BUILDING vous accompagne à chaque étape.</p>
-    </div>
+</header>
+<main id="main">
+<section class="phead">
+  <div class="wrap phead__in">
+    <h1 class="phead__h" data-en="Our services">Nos services</h1>
+    <p class="phead__lead" data-en="Twelve trades grouped in four stages, from design to the systems that bring a building to life.">Douze métiers regroupés en quatre étapes, de la conception aux systèmes qui font vivre un bâtiment.</p>
   </div>
 </section>
-
-<!-- Bannière accroche -->
-<section class="desire-banner">
-  <div class="wrap">
-    <div class="desire-inner reveal">
-      <span class="desire-eyebrow"><i class="fas fa-star"></i> ARCHIRAM BUILDING</span>
-      <h2 class="desire-title">L'objet de<br><em>vos désirs</em></h2>
-      <p class="desire-sub">Chaque projet est unique. Nous transformons vos ambitions en réalisations d'exception — de l'esquisse à la remise des clés.</p>
-      <a href="devis.html" class="btn btn-primary"><i class="fas fa-arrow-right"></i> Concrétiser mon projet</a>
+<div class="wrap grp-nav"><nav aria-label="Familles de services" data-en-aria-label="Service groups"><ul><li><a href="#concevoir" data-en="Design and study">Concevoir et étudier</a></li><li><a href="#construire" data-en="Build">Construire</a></li><li><a href="#amenager" data-en="Fit out and decorate">Aménager et décorer</a></li><li><a href="#equiper" data-en="Equip">Équiper</a></li></ul></nav></div><section class="grp" id="concevoir">
+  <div class="wrap grp__in">
+    <div class="grp__side">
+      <h2 class="h2" data-en="Design and study">Concevoir et étudier</h2>
+      <p data-en="The project takes shape on paper: plans, calculations and approvals.">Le projet prend forme sur le papier : plans, calculs et autorisations.</p>
+      <img class="grp__img" src="assets/img/immeuble-facade.webp" srcset="assets/img/immeuble-facade-640.webp 640w, assets/img/immeuble-facade.webp 756w" sizes="(min-width: 900px) 30vw, 90vw" width="756" height="1008" alt="Façade d&#x27;un immeuble à revêtement vert, vue depuis la rue" data-en-alt="Facade of a building with green cladding, seen from the street" loading="lazy" decoding="async">
     </div>
+    <div class="grp__list"><article class="svc" id="architecture"><h3 class="svc__t" data-en="Architecture">Architecture</h3><p class="svc__d" data-en="Bespoke architectural design from concept to planning approval, with a unique and enduring aesthetic vision.">Conception architecturale sur mesure, des plans aux permis de construire, avec une vision esthétique unique et durable.</p><ul class="svc__f"><li data-en="Complete architectural plans">Plans architecturaux complets</li><li data-en="Building permits and compliance">Permis de construire et conformité</li><li data-en="3D modelling and realistic renders">Modélisation 3D et rendu réaliste</li><li data-en="Architectural site supervision">Suivi architectural de chantier</li></ul></article><article class="svc" id="ingenierie"><h3 class="svc__t" data-en="Civil engineering">Ingénierie BTP</h3><p class="svc__d" data-en="Technical studies, structural calculations and civil engineering solutions for durable, safe and code-compliant structures.">Études techniques, calculs de structures et solutions d'ingénierie du bâtiment et des travaux publics pour des ouvrages durables et sûrs.</p><ul class="svc__f"><li data-en="Structural and foundation studies">Études de structures et fondations</li><li data-en="Reinforced concrete and steel frame calculations">Calculs béton armé et charpente métallique</li><li data-en="Roads and utility networks">VRD et réseaux divers</li><li data-en="Technical expertise and certification">Expertise technique et certification</li></ul></article></div>
   </div>
 </section>
-
-<!-- Why ARCHIRAM -->
-<section class="section">
-  <div class="wrap">
-    <div class="sec-header reveal">
-      <p class="sec-tag" data-i18n="why_tag">Pourquoi ARCHIRAM</p>
-      <h2 class="sec-title" data-i18n="why_title">L'excellence,<br>notre standard</h2>
+<section class="grp" id="construire">
+  <div class="wrap grp__in">
+    <div class="grp__side">
+      <h2 class="h2" data-en="Build">Construire</h2>
+      <p data-en="The site itself, from structure to compliance, with the right equipment.">Le chantier, du gros œuvre à la mise aux normes, avec le matériel qu'il faut.</p>
+      <img class="grp__img" src="assets/img/immeuble-balcons.webp" srcset="assets/img/immeuble-balcons-640.webp 640w, assets/img/immeuble-balcons.webp 960w" sizes="(min-width: 900px) 30vw, 90vw" width="960" height="1280" alt="Balcons et ouvertures de l&#x27;immeuble à façade verte" data-en-alt="Balconies and openings of the green-fronted building" loading="lazy" decoding="async">
     </div>
-    <div class="pillars-grid">
-      <div class="pillar reveal" style="--di:0ms">
-        <div class="pillar-icon" style="background:var(--gold-t);color:var(--gold)"><i class="fas fa-medal"></i></div>
-        <h4 data-i18n="p1_title">Expertise reconnue</h4>
-        <p data-i18n="p1_desc">10 ans d'expérience dans la conception et la réalisation de projets architecturaux d'exception en Afrique de l'Ouest.</p>
-      </div>
-      <div class="pillar reveal" style="--di:100ms">
-        <div class="pillar-icon" style="background:rgba(56,189,248,.12);color:var(--sky)"><i class="fas fa-leaf"></i></div>
-        <h4 data-i18n="p2_title">Matériaux durables</h4>
-        <p data-i18n="p2_desc">Sélection rigoureuse des matériaux les plus qualitatifs pour des constructions durables et esthétiquement supérieures.</p>
-      </div>
-      <div class="pillar reveal" style="--di:200ms">
-        <div class="pillar-icon" style="background:rgba(74,222,128,.12);color:var(--emerald)"><i class="fas fa-shield-alt"></i></div>
-        <h4 data-i18n="p3_title">Livraison garantie</h4>
-        <p data-i18n="p3_desc">Respect strict des délais et du budget convenus, avec suivi de chantier transparent et reporting régulier.</p>
+    <div class="grp__list"><article class="svc" id="ecologique"><h3 class="svc__t" data-en="Ecological construction">Construction écologique</h3><p class="svc__d" data-en="Eco-responsible construction using sustainable materials, low-impact techniques and bioclimatic solutions.">Maîtrise d'œuvre éco-responsable : matériaux durables, techniques à faible impact environnemental et solutions bioclimatiques.</p><ul class="svc__f"><li data-en="Bio-based and durable materials">Matériaux biosourcés et durables</li><li data-en="Bioclimatic design">Conception bioclimatique</li><li data-en="Water management and renewable energy">Gestion de l'eau et énergies renouvelables</li><li data-en="Certification and carbon footprint">Certification et bilan carbone</li></ul></article><article class="svc" id="erp"><h3 class="svc__t" data-en="ERP finishing works">Finitions ERP</h3><p class="svc__d" data-en="Finishing and compliance works for public establishments: fire safety, accessibility, signage and regulatory fit-outs.">Finitions et mise en conformité des établissements recevant du public : sécurité incendie, accessibilité PMR, signalétique.</p><ul class="svc__f"><li data-en="Fire safety and signage">Sécurité incendie et signalétique</li><li data-en="Accessibility">Accessibilité PMR</li><li data-en="Compliant partitions and false ceilings">Cloisons et faux-plafonds conformes</li><li data-en="Regulatory upgrades">Mise aux normes</li></ul></article><article class="svc" id="ascenseurs"><h3 class="svc__t" data-en="Elevator installation">Montage d'ascenseurs</h3><p class="svc__d" data-en="Installation, commissioning and maintenance of elevators for residential, commercial and industrial buildings.">Installation, mise en service et maintenance d'ascenseurs pour immeubles résidentiels, commerciaux et industriels.</p><ul class="svc__f"><li data-en="Full installation and commissioning">Installation et mise en service complète</li><li data-en="Residential and commercial elevators">Ascenseurs résidentiels et commerciaux</li><li data-en="Preventive and corrective maintenance">Maintenance préventive et corrective</li><li data-en="Safety compliance">Mise aux normes de sécurité</li></ul></article><article class="svc" id="location"><h3 class="svc__t" data-en="Construction equipment rental">Location de matériaux de chantier</h3><p class="svc__d" data-en="Scaffolding, formwork, tools and site equipment for individuals and professionals, with delivery and support.">Échafaudages, coffrages, outillages et équipements de chantier pour particuliers et professionnels, avec livraison et assistance.</p><ul class="svc__f"><li data-en="Tube and facade scaffolding">Échafaudages tubulaires et de façade</li><li data-en="Formwork and shuttering">Coffrages et banches</li><li data-en="Tools and site machinery">Outillage et engins de chantier</li><li data-en="Delivery and technical support">Livraison et assistance technique</li></ul></article></div>
+  </div>
+</section>
+<section class="grp" id="amenager">
+  <div class="wrap grp__in">
+    <div class="grp__side">
+      <h2 class="h2" data-en="Fit out and decorate">Aménager et décorer</h2>
+      <p data-en="Interiors designed down to the detail, right up to the artwork on the wall.">Des intérieurs pensés dans le détail, jusqu'à l'œuvre accrochée au mur.</p>
+      <img class="grp__img" src="assets/img/salon-fauteuil-jaune.webp" srcset="assets/img/salon-fauteuil-jaune-640.webp 640w, assets/img/salon-fauteuil-jaune.webp 1080w" sizes="(min-width: 900px) 30vw, 90vw" width="1080" height="720" alt="Salon avec canapé rond, fauteuil jaune et tableau coloré" data-en-alt="Lounge with a round sofa, yellow armchair and colourful painting" loading="lazy" decoding="async">
+    </div>
+    <div class="grp__list"><article class="svc" id="interieure"><h3 class="svc__t" data-en="Interior architecture">Architecture intérieure</h3><p class="svc__d" data-en="Design and fit-out of interior spaces blending functionality, refined aesthetics and strong personal identity.">Conception et aménagement d'espaces intérieurs alliant fonctionnalité, esthétique raffinée et identité forte.</p><ul class="svc__f"><li data-en="Bespoke layout plans">Plan d'aménagement sur mesure</li><li data-en="Furniture and materials selection">Sélection du mobilier et des matériaux</li><li data-en="Architectural lighting">Éclairage architectural</li><li data-en="Full decoration and styling">Décoration et mise en scène complète</li></ul></article><article class="svc" id="finitions"><h3 class="svc__t" data-en="Finishing and interior decoration">Finitions et décoration intérieure</h3><p class="svc__d" data-en="Meticulous finishing works and high-end decoration: paint, coverings, joinery and accessories to elevate every space.">Finitions soignées et décoration haut de gamme : peintures, revêtements, menuiseries et accessoires pour sublimer chaque espace.</p><ul class="svc__f"><li data-en="Floor and wall coverings">Revêtements de sols et de murs</li><li data-en="Aluminium and timber joinery">Menuiseries aluminium et bois</li><li data-en="Decorative painting">Peinture décorative</li><li data-en="Accessories and finishing touches">Accessoires et touches finales</li></ul></article><article class="svc" id="upcycling"><h3 class="svc__t" data-en="Ecological art and upcycling">Art écologique et upcycling</h3><p class="svc__d" data-en="Decorative artwork made from recycled materials: paintings, sculptures and installations that beautify while protecting the planet.">Œuvres décoratives créées à partir de matériaux recyclés : tableaux, sculptures et installations qui embellissent en préservant la planète.</p><ul class="svc__f"><li data-en="Upcycled paintings and murals">Tableaux et fresques upcycling</li><li data-en="Sculptures from recycled materials">Sculptures sur matériaux recyclés</li><li data-en="Eco-responsible decorative installations">Installations décoratives éco-responsables</li><li data-en="Custom art commissions">Commandes artistiques sur mesure</li></ul></article></div>
+  </div>
+</section>
+<section class="grp" id="equiper">
+  <div class="wrap grp__in">
+    <div class="grp__side">
+      <h2 class="h2" data-en="Equip">Équiper</h2>
+      <p data-en="The systems that make a building safe, connected and comfortable.">Les systèmes qui rendent un bâtiment sûr, connecté et confortable.</p>
+      <img class="grp__img" src="assets/img/serrure-porte-vitree.webp" srcset="assets/img/serrure-porte-vitree-640.webp 640w, assets/img/serrure-porte-vitree.webp 809w" sizes="(min-width: 900px) 30vw, 90vw" width="809" height="1080" alt="Serrure connectée à empreinte sur une porte vitrée" data-en-alt="Fingerprint smart lock on a glazed door" loading="lazy" decoding="async">
+    </div>
+    <div class="grp__list"><article class="svc" id="systemes"><h3 class="svc__t" data-en="Works and technical systems">Travaux et systèmes techniques</h3><p class="svc__d" data-en="Installation and maintenance of building systems: electrical, plumbing, HVAC, home automation and energy equipment.">Installation et maintenance des systèmes techniques : électricité, plomberie, climatisation, domotique et équipements énergétiques.</p><ul class="svc__f"><li data-en="Electrical work and switchboards">Électricité et tableaux électriques</li><li data-en="Plumbing and sanitary fittings">Plomberie et sanitaires</li><li data-en="Air conditioning and ventilation">Climatisation et ventilation</li><li data-en="Home automation and renewable energy">Domotique et énergies renouvelables</li></ul></article><article class="svc" id="informatique"><h3 class="svc__t" data-en="IT and computing">Informatique</h3><p class="svc__d" data-en="Network deployment, workstations, servers and cloud solutions tailored to businesses and individuals.">Réseaux, postes de travail, serveurs et solutions cloud adaptés aux besoins des entreprises et des particuliers.</p><ul class="svc__f"><li data-en="Networks and Wi-Fi">Réseaux et Wi-Fi</li><li data-en="Workstations and servers">Postes de travail et serveurs</li><li data-en="Cloud and backup">Cloud et sauvegarde</li><li data-en="Technical support and maintenance">Support technique et maintenance</li></ul></article><article class="svc" id="courant-faible"><h3 class="svc__t" data-en="Low-voltage systems">Courant faible</h3><p class="svc__d" data-en="CCTV, access control, intrusion and fire alarms, structured cabling and fibre optic for professional and residential premises.">Vidéosurveillance, contrôle d'accès, alarmes intrusion et incendie, câblage structuré et fibre optique pour locaux professionnels et résidentiels.</p><ul class="svc__f"><li data-en="CCTV">Vidéosurveillance</li><li data-en="Access control and intercom">Contrôle d'accès et interphonie</li><li data-en="Intrusion and fire alarms">Alarmes intrusion et incendie</li><li data-en="Structured cabling and fibre optic">Câblage structuré et fibre optique</li></ul></article></div>
+  </div>
+</section>
+<section class="sec sec--tint"><div class="wrap">
+  <div class="sec__head"><h2 class="h2" data-en="Frequently asked questions">Questions fréquentes</h2></div>
+  <div class="faq"><details class="faq__item"><summary><span data-en="How long does a construction project typically take?">Quelle est la durée moyenne d'un projet de construction ?</span><svg class="ico faq__ico" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><p data-en="Duration varies with complexity. A private villa typically takes 6 to 12 months, a commercial building 12 to 24 months. A detailed schedule is drawn up from the consultation.">La durée varie selon la complexité. Une villa individuelle prend généralement 6 à 12 mois, un immeuble commercial 12 à 24 mois. Un planning détaillé est établi dès la consultation.</p></details><details class="faq__item"><summary><span data-en="Do you offer turnkey services?">Proposez-vous des services clé en main ?</span><svg class="ico faq__ico" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><p data-en="Yes: architectural design, engineering, construction and finishes. You have a single contact throughout the project.">Oui : conception architecturale, ingénierie, construction et finitions. Vous avez un seul interlocuteur tout au long du projet.</p></details><details class="faq__item"><summary><span data-en="Do you work outside Lomé?">Travaillez-vous en dehors de Lomé ?</span><svg class="ico faq__ico" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><p data-en="Yes, in Togo, Ghana and other West African countries depending on the project. Contact us to discuss your situation.">Oui, au Togo, au Ghana et dans d'autres pays d'Afrique de l'Ouest selon les projets. Contactez-nous pour parler de votre situation.</p></details><details class="faq__item"><summary><span data-en="How is a project cost calculated?">Comment est calculé le coût d'un projet ?</span><svg class="ico faq__ico" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><p data-en="Cost depends on surface area, materials, architectural complexity and timeline. We provide a free estimate after an initial consultation.">Le coût dépend de la superficie, des matériaux, de la complexité architecturale et du calendrier. Nous réalisons une estimation gratuite après une première consultation.</p></details><details class="faq__item"><summary><span data-en="Do you offer a warranty on your constructions?">Offrez-vous une garantie sur vos constructions ?</span><svg class="ico faq__ico" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><p data-en="Yes, a ten-year warranty in line with applicable standards, plus a one-year completion warranty after handover.">Oui, une garantie décennale conforme aux normes en vigueur, ainsi qu'une garantie de parfait achèvement d'un an après la réception des travaux.</p></details><details class="faq__item"><summary><span data-en="Can plans be changed during construction?">Peut-on modifier les plans en cours de chantier ?</span><svg class="ico faq__ico" aria-hidden="true" focusable="false"><use href="#i-plus"/></svg></summary><p data-en="Minor changes are possible but may affect cost and schedule. We recommend finalising the plans before construction begins.">Les modifications mineures sont possibles mais peuvent changer le coût et le délai. Nous recommandons de figer les plans avant le début du chantier.</p></details></div>
+</div></section>
+<section class="cta">
+  <div class="wrap cta__in">
+    <h2 class="cta__h" data-en="A project in mind?">Un projet en tête ?</h2>
+    <div class="cta__side">
+      <p data-en="Tell us what it is about, we reply within 24 business hours.">Dites-nous de quoi il s'agit, nous vous répondons sous 24 heures ouvrables.</p>
+      <div class="cta__row">
+        <a class="btn btn--accent" href="devis.html" data-en="Request a free quote">Demander un devis gratuit</a>
+        <a class="btn btn--light" href="https://wa.me/22898067744" target="_blank" rel="noopener" data-en="Write on WhatsApp">Écrire sur WhatsApp</a>
       </div>
     </div>
   </div>
 </section>
-
-<!-- Services Alternés -->
-<section class="section section-alt">
-  <div class="wrap">
-
-    <!-- Service 1 — Architecture -->
-    <div class="srv-alt reveal">
-      <div class="srv-alt-img"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80" alt="Plans architecturaux" loading="lazy"></div>
-      <div class="srv-alt-body">
-        <p class="srv-alt-num">01</p>
-        <i class="fas fa-drafting-compass srv-alt-icon"></i>
-        <h3>Architecture</h3>
-        <p>Conception architecturale sur mesure avec une approche esthétique unique. Nos architectes transforment vos idées en plans détaillés, en respectant les normes locales et vos aspirations les plus exigeantes.</p>
-        <ul class="srv-feat-list">
-          <li class="srv-feat">Plans architecturaux complets</li>
-          <li class="srv-feat">Permis de construire &amp; conformité</li>
-          <li class="srv-feat">Modélisation 3D &amp; rendu réaliste</li>
-          <li class="srv-feat">Suivi architectural de chantier</li>
-        </ul>
-        <a href="devis.html" class="btn btn-primary">Démarrer un projet</a>
-      </div>
+</main>
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <img class="brand__img brand__img--light" src="assets/logo.png" width="600" height="230" alt="ARCHIRAM BUILDING" loading="lazy">
+      <img class="brand__img brand__img--dark" src="assets/logo-on-dark.png" width="600" height="230" alt="" aria-hidden="true" loading="lazy">
+      <p data-en="Architecture, construction, interiors and technical systems in Lomé.">Architecture, construction, aménagement et systèmes techniques à Lomé.</p>
     </div>
-
-    <!-- Service 2 — Construction Écologique (reverse) -->
-    <div class="srv-alt reveal">
-      <div class="srv-alt-body" style="order:1">
-        <p class="srv-alt-num">02</p>
-        <i class="fas fa-leaf srv-alt-icon"></i>
-        <h3>Construction Écologique</h3>
-        <p>Maîtrise d'œuvre éco-responsable utilisant des matériaux durables et des techniques à faible impact environnemental. Nous concevons des bâtiments bioclimatiques, sains et performants pour aujourd'hui et demain.</p>
-        <ul class="srv-feat-list">
-          <li class="srv-feat">Matériaux biosourcés &amp; durables</li>
-          <li class="srv-feat">Conception bioclimatique</li>
-          <li class="srv-feat">Gestion des eaux &amp; énergies renouvelables</li>
-          <li class="srv-feat">Certification &amp; bilan carbone</li>
-        </ul>
-        <a href="devis.html" class="btn btn-primary">Démarrer un projet</a>
-      </div>
-      <div class="srv-alt-img" style="order:2"><img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80" alt="Construction écologique et panneaux solaires" loading="lazy"></div>
-    </div>
-
-    <!-- Service 3 — Architecture Intérieure -->
-    <div class="srv-alt reveal">
-      <div class="srv-alt-img"><img src="https://images.unsplash.com/photo-1633681926035-ec1ac984418a?w=800&q=80" alt="Architecture intérieure haut de gamme" loading="lazy"></div>
-      <div class="srv-alt-body">
-        <p class="srv-alt-num">03</p>
-        <i class="fas fa-couch srv-alt-icon"></i>
-        <h3>Architecture Intérieure</h3>
-        <p>Conception et aménagement d'espaces intérieurs alliant fonctionnalité, esthétique raffinée et identité personnelle forte. Chaque pièce devient une œuvre à vivre, pensée dans ses moindres détails.</p>
-        <ul class="srv-feat-list">
-          <li class="srv-feat">Plan d'aménagement sur mesure</li>
-          <li class="srv-feat">Sélection mobilier &amp; matériaux</li>
-          <li class="srv-feat">Éclairage architectural</li>
-          <li class="srv-feat">Décoration &amp; mise en scène complète</li>
-        </ul>
-        <a href="devis.html" class="btn btn-primary">Démarrer un projet</a>
-      </div>
-    </div>
-
-    <!-- Service 4 — Ingénierie BTP (reverse) -->
-    <div class="srv-alt reveal">
-      <div class="srv-alt-body" style="order:1">
-        <p class="srv-alt-num">04</p>
-        <i class="fas fa-hard-hat srv-alt-icon"></i>
-        <h3>Ingénierie BTP</h3>
-        <p>Études techniques approfondies et solutions d'ingénierie du bâtiment et des travaux publics pour garantir la solidité, la sécurité et la durabilité de vos ouvrages, conformément aux normes en vigueur.</p>
-        <ul class="srv-feat-list">
-          <li class="srv-feat">Études de structures &amp; fondations</li>
-          <li class="srv-feat">Calculs béton armé &amp; charpente métal</li>
-          <li class="srv-feat">VRD &amp; réseaux divers</li>
-          <li class="srv-feat">Expertise technique &amp; certification</li>
-        </ul>
-        <a href="devis.html" class="btn btn-primary">Démarrer un projet</a>
-      </div>
-      <div class="srv-alt-img" style="order:2"><img src="https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?w=800&q=80" alt="Chantier de construction béton armé" loading="lazy"></div>
-    </div>
-
-    <!-- Service 5 — Finitions & Décoration Intérieure -->
-    <div class="srv-alt reveal">
-      <div class="srv-alt-img"><img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=800&q=80" alt="Travaux de peinture et finitions intérieures" loading="lazy"></div>
-      <div class="srv-alt-body">
-        <p class="srv-alt-num">05</p>
-        <i class="fas fa-paint-brush srv-alt-icon"></i>
-        <h3>Finitions &amp; Décoration Intérieure</h3>
-        <p>Travaux de finition soignés et décoration intérieure haut de gamme pour sublimer chaque espace. Peintures, revêtements, menuiseries et accessoires choisis avec soin, au détail près.</p>
-        <ul class="srv-feat-list">
-          <li class="srv-feat">Revêtements sols &amp; murs de qualité</li>
-          <li class="srv-feat">Menuiseries aluminium &amp; bois</li>
-          <li class="srv-feat">Peinture décorative &amp; effets</li>
-          <li class="srv-feat">Accessoires &amp; touches finales</li>
-        </ul>
-        <a href="devis.html" class="btn btn-primary">Démarrer un projet</a>
-      </div>
-    </div>
-
-    <!-- Service 6 — Art Écologique & Upcycling (reverse) -->
-    <div class="srv-alt reveal">
-      <div class="srv-alt-body" style="order:1">
-        <p class="srv-alt-num">06</p>
-        <i class="fas fa-recycle srv-alt-icon"></i>
-        <h3>Art Écologique &amp; Upcycling</h3>
-        <p>Création d'œuvres décoratives uniques à partir de matériaux recyclés et réemployés : tableaux, sculptures et installations. L'upcycling art éco-responsable qui embellit vos espaces tout en préservant la planète.</p>
-        <ul class="srv-feat-list">
-          <li class="srv-feat">Tableaux &amp; fresques upcycling</li>
-          <li class="srv-feat">Sculptures sur matériaux recyclés</li>
-          <li class="srv-feat">Installations décoratives éco-responsables</li>
-          <li class="srv-feat">Commandes artistiques personnalisées</li>
-        </ul>
-        <a href="devis.html" class="btn btn-primary">Démarrer un projet</a>
-      </div>
-      <div class="srv-alt-img" style="order:2"><img src="https://images.unsplash.com/photo-1691430596599-d8268793294b?w=800&q=80" alt="Matériaux recyclés et art upcycling" loading="lazy"></div>
-    </div>
-
-    <!-- Service 7 — Location de Matériaux de Chantier -->
-    <div class="srv-alt reveal">
-      <div class="srv-alt-img"><img src="https://images.unsplash.com/photo-1556886283-a3944a060a52?w=800&q=80" alt="Échafaudage sur façade de bâtiment" loading="lazy"></div>
-      <div class="srv-alt-body">
-        <p class="srv-alt-num">07</p>
-        <i class="fas fa-truck srv-alt-icon"></i>
-        <h3>Location de Matériaux de Chantier</h3>
-        <p>Mise à disposition d'échafaudages, coffrages, outillages et équipements de chantier pour particuliers et professionnels. Livraison sur site et assistance technique pour faciliter vos travaux.</p>
-        <ul class="srv-feat-list">
-          <li class="srv-feat">Échafaudages tubulaires &amp; façade</li>
-          <li class="srv-feat">Coffrages &amp; banche</li>
-          <li class="srv-feat">Outillage &amp; engins de chantier</li>
-          <li class="srv-feat">Livraison &amp; assistance technique</li>
-        </ul>
-        <a href="devis.html" class="btn btn-primary">Faire une demande</a>
-      </div>
-    </div>
-
-    <!-- Service 8 — Finitions ERP (reverse) -->
-    <div class="srv-alt reveal">
-      <div class="srv-alt-body" style="order:1">
-        <p class="srv-alt-num">08</p>
-        <i class="fas fa-building srv-alt-icon"></i>
-        <h3>Finitions ERP</h3>
-        <p>Travaux de finition et mise en conformité pour Établissements Recevant du Public (commerces, hôtels, écoles, hôpitaux…). Nous assurons sécurité incendie, accessibilité PMR et aménagements réglementaires.</p>
-        <ul class="srv-feat-list">
-          <li class="srv-feat">Sécurité incendie &amp; signalétique</li>
-          <li class="srv-feat">Accessibilité PMR</li>
-          <li class="srv-feat">Cloisons &amp; faux-plafonds conformes</li>
-          <li class="srv-feat">Mise aux normes &amp; réception préfectorale</li>
-        </ul>
-        <a href="devis.html" class="btn btn-primary">Démarrer un projet</a>
-      </div>
-      <div class="srv-alt-img" style="order:2"><img src="https://images.unsplash.com/photo-1497366412874-3415097a27e7?w=800&q=80" alt="Aménagement intérieur établissement recevant du public" loading="lazy"></div>
-    </div>
-
-    <!-- Service 9 — Travaux & Systèmes Techniques -->
-    <div class="srv-alt reveal">
-      <div class="srv-alt-img"><img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=800&q=80" alt="Installation électrique et systèmes techniques du bâtiment" loading="lazy"></div>
-      <div class="srv-alt-body">
-        <p class="srv-alt-num">09</p>
-        <i class="fas fa-tools srv-alt-icon"></i>
-        <h3>Travaux &amp; Systèmes Techniques</h3>
-        <p>Installation et maintenance des systèmes techniques du bâtiment : électricité, plomberie, climatisation, domotique et équipements énergétiques. Un confort optimal et une performance durable pour votre bâtiment.</p>
-        <ul class="srv-feat-list">
-          <li class="srv-feat">Électricité &amp; tableau électrique</li>
-          <li class="srv-feat">Plomberie &amp; sanitaires</li>
-          <li class="srv-feat">Climatisation &amp; ventilation</li>
-          <li class="srv-feat">Domotique &amp; énergies renouvelables</li>
-        </ul>
-        <a href="devis.html" class="btn btn-primary">Démarrer un projet</a>
-      </div>
-    </div>
-
-    <!-- Service 10 — Montage d'Ascenseurs (reverse) -->
-    <div class="srv-alt reveal">
-      <div class="srv-alt-body" style="order:1">
-        <p class="srv-alt-num">10</p>
-        <i class="fas fa-arrow-up srv-alt-icon"></i>
-        <h3>Montage d'Ascenseurs</h3>
-        <p>Installation, mise en service et maintenance d'ascenseurs pour immeubles résidentiels, commerciaux et industriels. Nous assurons conformité aux normes de sécurité, fiabilité mécanique et confort d'utilisation à chaque étage.</p>
-        <ul class="srv-feat-list">
-          <li class="srv-feat">Installation &amp; mise en service complète</li>
-          <li class="srv-feat">Ascenseurs résidentiels &amp; commerciaux</li>
-          <li class="srv-feat">Maintenance préventive &amp; corrective</li>
-          <li class="srv-feat">Mise aux normes &amp; certification sécurité</li>
-        </ul>
-        <a href="devis.html" class="btn btn-primary">Démarrer un projet</a>
-      </div>
-      <div class="srv-alt-img" style="order:2"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Installation d'ascenseur dans un immeuble" loading="lazy"></div>
-    </div>
-
-    <!-- Service 11 — Informatique -->
-    <div class="srv-alt reveal">
-      <div class="srv-alt-img"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80" alt="Infrastructure informatique et réseau" loading="lazy"></div>
-      <div class="srv-alt-body">
-        <p class="srv-alt-num">11</p>
-        <i class="fas fa-laptop-code srv-alt-icon"></i>
-        <h3>Informatique</h3>
-        <p>Conception, installation et maintenance d'infrastructures informatiques pour entreprises et particuliers. Déploiement de réseaux, postes de travail, serveurs et solutions cloud adaptés à vos besoins opérationnels.</p>
-        <ul class="srv-feat-list">
-          <li class="srv-feat">Déploiement réseaux &amp; Wi-Fi</li>
-          <li class="srv-feat">Installation postes &amp; serveurs</li>
-          <li class="srv-feat">Solutions cloud &amp; sauvegarde</li>
-          <li class="srv-feat">Support technique &amp; maintenance</li>
-        </ul>
-        <a href="devis.html" class="btn btn-primary">Démarrer un projet</a>
-      </div>
-    </div>
-
-    <!-- Service 12 — Courant Faible (reverse) -->
-    <div class="srv-alt reveal">
-      <div class="srv-alt-body" style="order:1">
-        <p class="srv-alt-num">12</p>
-        <i class="fas fa-wifi srv-alt-icon"></i>
-        <h3>Courant Faible</h3>
-        <p>Installation des systèmes de courant faible pour une sécurité et une connectivité optimales : vidéosurveillance, contrôle d'accès, interphonie, alarme intrusion et câblage structuré pour locaux professionnels et résidentiels.</p>
-        <ul class="srv-feat-list">
-          <li class="srv-feat">Vidéosurveillance &amp; CCTV</li>
-          <li class="srv-feat">Contrôle d'accès &amp; interphonie</li>
-          <li class="srv-feat">Alarme intrusion &amp; incendie</li>
-          <li class="srv-feat">Câblage structuré &amp; fibre optique</li>
-        </ul>
-        <a href="devis.html" class="btn btn-primary">Démarrer un projet</a>
-      </div>
-      <div class="srv-alt-img" style="order:2"><img src="https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80" alt="Systèmes de courant faible et vidéosurveillance" loading="lazy"></div>
-    </div>
-
-  </div>
-</section>
-
-<!-- Process -->
-<section class="section">
-  <div class="wrap">
-    <div class="sec-header reveal">
-      <p class="sec-tag" data-i18n="proc_tag">Notre Processus</p>
-      <h2 class="sec-title" data-i18n="proc_title">Comment nous<br>travaillons</h2>
-    </div>
-    <div class="process-grid">
-      <div class="proc-step-inner reveal" style="--di:0ms">
-        <div class="proc-num"><i class="fas fa-comments"></i></div>
-        <h4 data-i18n="proc1_title">Consultation</h4>
-        <p data-i18n="proc1_desc">Rencontre initiale pour comprendre votre projet, vos besoins et votre vision personnelle.</p>
-      </div>
-      <div class="proc-step-inner reveal" style="--di:100ms">
-        <div class="proc-num"><i class="fas fa-pencil-ruler"></i></div>
-        <h4 data-i18n="proc2_title">Conception</h4>
-        <p data-i18n="proc2_desc">Élaboration des plans et propositions de design sur mesure adaptés à vos attentes.</p>
-      </div>
-      <div class="proc-step-inner reveal" style="--di:200ms">
-        <div class="proc-num"><i class="fas fa-hard-hat"></i></div>
-        <h4 data-i18n="proc3_title">Réalisation</h4>
-        <p data-i18n="proc3_desc">Exécution rigoureuse des travaux avec suivi qualité à chaque étape du chantier.</p>
-      </div>
-      <div class="proc-step-inner reveal" style="--di:300ms">
-        <div class="proc-num"><i class="fas fa-key"></i></div>
-        <h4 data-i18n="proc4_title">Livraison</h4>
-        <p data-i18n="proc4_desc">Remise des clés et accompagnement post-livraison pour votre satisfaction totale.</p>
-      </div>
+    <div><h2 class="foot__h" data-en="Pages">Pages</h2><ul class="foot__list"><li><a href="index.html" data-en="Home">Accueil</a></li><li><a href="services.html" data-en="Services">Services</a></li><li><a href="projects.html" data-en="Projects">Réalisations</a></li><li><a href="about.html" data-en="About">À propos</a></li><li><a href="contact.html" data-en="Contact">Contact</a></li><li><a href="devis.html" data-en="Free quote">Devis gratuit</a></li></ul></div>
+    <div><h2 class="foot__h" data-en="Services">Services</h2><ul class="foot__list"><li><a href="services.html#concevoir" data-en="Design and study">Concevoir et étudier</a></li><li><a href="services.html#construire" data-en="Build">Construire</a></li><li><a href="services.html#amenager" data-en="Fit out and decorate">Aménager et décorer</a></li><li><a href="services.html#equiper" data-en="Equip">Équiper</a></li></ul></div>
+    <div>
+      <h2 class="foot__h">Contact</h2>
+      <ul class="foot__list">
+        <li><a href="https://wa.me/22898067744" rel="noopener">+228 98 06 77 44</a></li>
+        <li><a href="mailto:binaeltoudeka@gmail.com">binaeltoudeka@gmail.com</a></li>
+        <li><a href="mailto:archi.hiram@outlook.fr">archi.hiram@outlook.fr</a></li>
+        <li><a href="https://instagram.com/alabuilding.tg" rel="noopener" target="_blank">@alabuilding.tg</a></li>
+        <li>Avedji Wessomé, Lomé, Togo</li>
+      </ul>
     </div>
   </div>
-</section>
-
-<!-- FAQ -->
-<section class="section section-alt">
-  <div class="wrap">
-    <div class="sec-header reveal">
-      <p class="sec-tag" data-i18n="faq_tag">FAQ</p>
-      <h2 class="sec-title" data-i18n="faq_title">Questions fréquentes</h2>
-    </div>
-    <div class="faq-list reveal" id="faqList"></div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="section">
-  <div class="wrap">
-    <div class="cta-banner reveal">
-      <h2 data-i18n="cta_title">Prêt à démarrer votre projet ?</h2>
-      <p data-i18n="cta_sub">Contactez-nous dès aujourd'hui pour une consultation offerte sans engagement.</p>
-      <div class="cta-actions">
-        <a href="devis.html" class="btn btn-primary" data-i18n="cta_btn1"><i class="fas fa-file-alt"></i> Obtenir un devis gratuit</a>
-        <a href="https://wa.me/22898067744" class="btn btn-ghost" target="_blank" rel="noopener" data-i18n="cta_btn2"><i class="fab fa-whatsapp"></i> Nous appeler</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Footer -->
-<footer id="footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <p class="footer-logo"><img src="assets/LOGO Archi.png" alt="ARCHIRAM BUILDING"></p>
-        <p class="footer-tag">Architecture. Construction. Excellence.</p>
-        <p class="footer-addr"><i class="fas fa-map-marker-alt"></i> Avedji Wessomé, Lomé, Togo</p>
-        <div class="footer-social">
-          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-          <a href="https://www.instagram.com/alabuilding.tg" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="https://wa.me/22898067744" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <p class="footer-heading"><i class="fas fa-compass"></i> Navigation</p>
-        <ul>
-          <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
-          <li><a href="services.html"><i class="fas fa-cogs"></i> Services</a></li>
-          <li><a href="projects.html"><i class="fas fa-building"></i> Projets</a></li>
-          <li><a href="about.html"><i class="fas fa-users"></i> À Propos</a></li>
-          <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <p class="footer-heading"><i class="fas fa-th-large"></i> Services</p>
-        <ul>
-          <li><a href="devis.html"><i class="fas fa-drafting-compass"></i> Architecture</a></li>
-          <li><a href="devis.html"><i class="fas fa-leaf"></i> Construction Écologique</a></li>
-          <li><a href="devis.html"><i class="fas fa-hard-hat"></i> Ingénierie BTP</a></li>
-          <li><a href="devis.html"><i class="fas fa-arrow-up"></i> Montage Ascenseurs</a></li>
-          <li><a href="devis.html"><i class="fas fa-laptop-code"></i> Informatique</a></li>
-          <li><a href="devis.html"><i class="fas fa-wifi"></i> Courant Faible</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <p class="footer-heading"><i class="fas fa-phone-alt"></i> Contact</p>
-        <a href="https://wa.me/22898067744" class="footer-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> +228 98 06 77 44</a>
-        <a href="mailto:binaeltoudeka@gmail.com" class="footer-email"><i class="fas fa-envelope"></i> binaeltoudeka@gmail.com</a>
-        <a href="mailto:archi.hiram@outlook.fr" class="footer-email"><i class="fas fa-envelope"></i> archi.hiram@outlook.fr</a>
-        <a href="devis.html" class="btn btn-primary" style="margin-top:1rem;font-size:.7rem"><i class="fas fa-file-alt"></i> Devis gratuit</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>© 2026 ARCHIRAM BUILDING – Archiram Link Africa. Tous droits réservés.</p>
-      <div class="footer-links">
-        <a href="politique-confidentialite.html"><i class="fas fa-lock"></i> Politique de confidentialité</a>
-      </div>
-    </div>
+  <div class="wrap foot__legal">
+    <p>© 2026 ARCHIRAM BUILDING, Archiram Link Africa. <span data-en="All rights reserved.">Tous droits réservés.</span></p>
+    <a href="politique-confidentialite.html" data-en="Privacy policy">Politique de confidentialité</a>
   </div>
 </footer>
-
-<a href="https://wa.me/22898067744?text=Bonjour%20ARCHIRAM%20BUILDING%2C%20je%20voudrais%20des%20informations%20sur%20vos%20services." class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
-  <i class="fab fa-whatsapp"></i>
-  <span class="wa-tip">Discutons sur WhatsApp</span>
-</a>
-<button id="back-top" aria-label="Retour en haut"><i class="fas fa-arrow-up"></i></button>
-
-<script src="script.js"></script>
-<script>
-const FAQ_DATA = {
-  fr: [
-    { q: 'Quelle est la durée moyenne d\'un projet de construction ?', a: 'La durée varie selon la complexité du projet. Une villa individuelle prend généralement 6 à 12 mois, un immeuble commercial 12 à 24 mois. Nous établissons un planning détaillé dès la phase de consultation.' },
-    { q: 'Proposez-vous des services clé en main ?', a: 'Oui, nous proposons une offre complète de A à Z : conception architecturale, ingénierie, construction et finitions. Vous n\'avez qu\'un seul interlocuteur tout au long du projet.' },
-    { q: 'Travaillez-vous en dehors de Lomé ?', a: 'Absolument. Nous intervenons au Togo, au Ghana et dans d\'autres pays d\'Afrique de l\'Ouest selon les projets. Contactez-nous pour discuter de votre situation géographique.' },
-    { q: 'Comment est calculé le coût d\'un projet ?', a: 'Le coût dépend de la superficie, des matériaux choisis, de la complexité architecturale et du calendrier. Nous réalisons une estimation gratuite après une consultation initiale.' },
-    { q: 'Offrez-vous une garantie sur vos constructions ?', a: 'Oui, nous offrons une garantie décennale sur nos constructions conformément aux normes en vigueur, ainsi qu\'une garantie de parfait achèvement d\'un an après réception des travaux.' },
-    { q: 'Est-il possible de modifier les plans en cours de chantier ?', a: 'Les modifications mineures sont possibles mais peuvent entraîner des ajustements de coût et de délai. Nous recommandons de finaliser les plans avant le début du chantier pour éviter les surcoûts.' }
-  ],
-  en: [
-    { q: 'How long does a construction project typically take?', a: 'Duration varies by project complexity. A private villa typically takes 6 to 12 months; a commercial building 12 to 24 months. We establish a detailed schedule from the consultation phase.' },
-    { q: 'Do you offer turnkey services?', a: 'Yes, we offer a comprehensive A-to-Z service: architectural design, engineering, construction and finishes. You have a single point of contact throughout the entire project.' },
-    { q: 'Do you work outside Lomé?', a: 'Absolutely. We operate in Togo, Ghana and other West African countries depending on the project. Contact us to discuss your geographic situation.' },
-    { q: 'How is a project cost calculated?', a: 'Cost depends on surface area, chosen materials, architectural complexity and timeline. We provide a free estimate after an initial consultation.' },
-    { q: 'Do you offer a construction warranty?', a: 'Yes, we offer a ten-year warranty on our constructions in accordance with applicable standards, as well as a one-year perfect completion warranty after handover.' },
-    { q: 'Can plans be changed during construction?', a: 'Minor modifications are possible but may result in cost and schedule adjustments. We recommend finalising plans before construction begins to avoid additional costs.' }
-  ]
-};
-
-function renderFAQ() {
-  const lang = localStorage.getItem('ala-lang') || 'fr';
-  const items = FAQ_DATA[lang] || FAQ_DATA.fr;
-  const list = document.getElementById('faqList');
-  list.innerHTML = items.map(item => `
-    <div class="faq-item">
-      <div class="faq-q">
-        <span>${item.q}</span>
-        <span class="faq-icon"><i class="fas fa-plus"></i></span>
-      </div>
-      <div class="faq-a"><div class="faq-a-body">${item.a}</div></div>
-    </div>
-  `).join('');
-
-  list.querySelectorAll('.faq-q').forEach(q => {
-    q.addEventListener('click', () => {
-      const item = q.parentElement;
-      const isOpen = item.classList.contains('open');
-      list.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
-      if (!isOpen) item.classList.add('open');
-    });
-  });
-}
-
-renderFAQ();
-document.getElementById('langToggle').addEventListener('click', () => setTimeout(renderFAQ, 50));
-</script>
+<a class="wa" href="https://wa.me/22898067744" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg><span data-en="Chat on WhatsApp">Écrire sur WhatsApp</span></a>
+<script src="script.js" defer></script>
 </body>
 </html>

@@ -1,673 +1,157 @@
 <!DOCTYPE html>
 <html lang="fr" data-theme="light">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ARCHIRAM BUILDING – Ingénierie BTP, construction écologique et architecture intérieure à Lomé, Togo.">
-  <title>ARCHIRAM BUILDING – Archiram Link Africa</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Oswald:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/png" href="assets/LOGO Archi.png">
-  <link rel="apple-touch-icon" href="assets/LOGO Archi.png">
-  <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#141414">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="ARCHIRAM BUILDING | Architecture and construction in Lomé, Togo">ARCHIRAM BUILDING | Architecture et construction à Lomé, Togo</title>
+<meta name="description" content="Ingénierie BTP, construction écologique et architecture intérieure à Lomé, Togo. De la conception à la remise des clés." data-en-content="Civil engineering, ecological construction and interior architecture in Lomé, Togo. From design to handover.">
+<meta name="theme-color" content="#F1F2EE">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ARCHIRAM BUILDING | Architecture et construction à Lomé, Togo">
+<meta property="og:description" content="Ingénierie BTP, construction écologique et architecture intérieure à Lomé, Togo. De la conception à la remise des clés.">
+<meta property="og:image" content="https://alabuilding.com/assets/img/immeuble-facade-large.webp">
+<meta property="og:url" content="https://alabuilding.com/">
+<link rel="icon" type="image/png" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('ala-theme');document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}</script>
 </head>
 <body>
-
-<!-- Progress bar -->
-<div id="scroll-progress"></div>
-
-<!-- ═══════════════════════ LOADING ═══════════════════════ -->
-<div id="loading-screen">
-  <div class="ld-inner">
-    <img src="assets/LOGO Archi.png" alt="ARCHIRAM BUILDING" class="ld-logo">
-    <div class="ld-bar"><div class="ld-fill"></div></div>
-    <p class="ld-tagline">Architecture · Construction · Excellence</p>
-  </div>
-</div>
-
-<!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
-<nav id="navbar" class="navbar-light">
-  <div class="nav-wrap">
-    <a href="index.html" class="nav-brand">
-      <img src="assets/LOGO Archi.png" alt="ARCHIRAM BUILDING">
+<a class="skip" href="#main" data-en="Skip to content">Aller au contenu</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol><symbol id="i-whatsapp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-5A9 9 0 1 1 8 19.4z"/><path d="M9 9.5c.5 2 2.5 4 5 5"/></symbol><symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></symbol></defs></svg>
+<header class="top" id="top">
+  <div class="top__bar wrap">
+    <a class="brand" href="index.html" aria-label="ARCHIRAM BUILDING">
+      <img class="brand__img brand__img--light" src="assets/logo.png" width="600" height="230" alt="ARCHIRAM BUILDING">
+      <img class="brand__img brand__img--dark" src="assets/logo-on-dark.png" width="600" height="230" alt="" aria-hidden="true">
     </a>
-    <ul class="nav-menu" id="navLinks">
-      <li><a href="index.html"    class="nav-item active" data-i18n="nav_home">Accueil</a></li>
-      <li><a href="services.html" class="nav-item" data-i18n="nav_services">Services</a></li>
-      <li><a href="projects.html" class="nav-item" data-i18n="nav_projects">Projets</a></li>
-      <li><a href="about.html"    class="nav-item" data-i18n="nav_about">À Propos</a></li>
-      <li><a href="contact.html"  class="nav-item" data-i18n="nav_contact">Contact</a></li>
-    </ul>
-    <div class="nav-controls">
-      <button class="ctrl-btn" id="langToggle" aria-label="Langue"><span id="langLabel">EN</span></button>
-      <button class="ctrl-btn" id="themeToggle" aria-label="Thème"><i class="fas fa-moon" id="themeIcon"></i></button>
-      <a href="devis.html" class="nav-quote" data-i18n="nav_cta">Devis gratuit</a>
-      <button class="nav-burger" id="hamburger" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
+    <nav class="nav" id="nav" aria-label="Navigation principale" data-en-aria-label="Main navigation">
+      <ul class="nav__list"><li><a href="index.html" aria-current="page" data-en="Home">Accueil</a></li><li><a href="services.html" data-en="Services">Services</a></li><li><a href="projects.html" data-en="Projects">Réalisations</a></li><li><a href="about.html" data-en="About">À propos</a></li><li><a href="contact.html" data-en="Contact">Contact</a></li><li class="nav__devis"><a href="devis.html" data-en="Free quote">Devis gratuit</a></li></ul>
+    </nav>
+    <div class="top__tools">
+      <button class="tool" id="langBtn" type="button" aria-label="Changer de langue" data-en-aria-label="Switch language"><span id="langLabel">EN</span></button>
+      <button class="tool" id="themeBtn" type="button" aria-label="Changer de thème" data-en-aria-label="Switch theme"><svg class="ico ico--moon" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg><svg class="ico ico--sun" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg></button>
+      <a class="btn btn--accent top__cta" href="devis.html" data-en="Free quote">Devis gratuit</a>
+      <button class="tool tool--menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-en-aria-label="Menu"><svg class="ico ico--open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="ico ico--close" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button>
     </div>
   </div>
-</nav>
+</header>
+<main id="main">
 
-<!-- ═══════════════════════ HERO ═══════════════════════ -->
-<section id="hero">
-  <div class="hero-top">
-    <div class="hero-dot hero-dot-tl"></div>
-    <div class="hero-dot hero-dot-tr"></div>
-    <span class="hero-label" data-i18n="hero_eyebrow">Architecture &amp; Construction — Lomé, Togo</span>
-    <h1 class="hero-h1">
-      <span class="hero-line1" data-i18n="hero_static">Nous bâtissons</span>
-      <span class="hero-line2" id="heroRotate">l'Excellence</span>
-    </h1>
-    <p class="hero-desc" data-i18n="hero_sub">Startup spécialisée en ingénierie BTP, construction écologique et architecture intérieure en Afrique de l'Ouest.</p>
-
-    <div class="hero-finder">
-      <div class="hf-tabs">
-        <button type="button" class="hf-tab active" data-tab="devis" data-i18n="hf_tab1">Devis</button>
-        <button type="button" class="hf-tab" data-tab="services" data-i18n="hf_tab2">Services</button>
-      </div>
-      <p class="hf-caption" data-i18n="hf_caption">Votre prochain projet commence ici</p>
-      <form class="hf-bar" id="heroFinder">
-        <div class="hf-field">
-          <span class="hf-flabel" data-i18n="hf_type_label">Type de projet</span>
-          <div class="hf-fctrl">
-            <i class="fas fa-drafting-compass"></i>
-            <select id="hfType">
-              <option value="Architecture" data-i18n="f_t1">Architecture</option>
-              <option value="Construction Écologique" data-i18n="f_t2">Construction Écologique</option>
-              <option value="Architecture Intérieure" data-i18n="f_t3">Architecture Intérieure</option>
-              <option value="Ingénierie BTP" data-i18n="f_t4">Ingénierie BTP</option>
-              <option value="Finitions &amp; Décoration" data-i18n="f_t5">Finitions &amp; Décoration</option>
-              <option value="Autre" data-i18n="f_t10">Autre</option>
-            </select>
-          </div>
-        </div>
-        <div class="hf-sep"></div>
-        <div class="hf-field">
-          <span class="hf-flabel" data-i18n="hf_city_label">Ville</span>
-          <div class="hf-fctrl">
-            <i class="fas fa-map-marker-alt"></i>
-            <select id="hfCity">
-              <option value="Lomé">Lomé</option>
-              <option value="Aného">Aného</option>
-              <option value="Accra">Accra</option>
-              <option value="Autre" data-i18n="f_t10">Autre</option>
-            </select>
-          </div>
-        </div>
-        <button type="submit" class="hf-submit"><span data-i18n="hf_submit">Démarrer</span> <i class="fas fa-arrow-right"></i></button>
-      </form>
-    </div>
-
-    <div class="hero-sub-links">
-      <a href="projects.html" data-i18n="hero_cta1">Voir nos projets <i class="fas fa-arrow-right"></i></a>
-    </div>
-  </div>
-
-  <div class="hero-photo">
-    <img src="assets/chbre.jpg" alt="Architecture ARCHIRAM BUILDING" loading="eager">
-    <span class="hero-photo-dot hero-photo-dot-1"></span>
-    <span class="hero-photo-dot hero-photo-dot-2"></span>
-  </div>
-
-  <div class="hero-kpis">
-    <div class="kpi kpi-gold">
-      <div class="kpi-ico-wrap"><i class="fas fa-award kpi-ico"></i></div>
-      <strong class="kpi-n">10+</strong>
-      <span class="kpi-l" data-i18n="hstat1">Ans d'expertise</span>
-    </div>
-    <div class="kpi kpi-sky">
-      <div class="kpi-ico-wrap"><i class="fas fa-building kpi-ico"></i></div>
-      <strong class="kpi-n">20+</strong>
-      <span class="kpi-l" data-i18n="hstat2">Projets réalisés</span>
-    </div>
-    <div class="kpi kpi-orange">
-      <div class="kpi-ico-wrap"><i class="fas fa-globe-africa kpi-ico"></i></div>
-      <strong class="kpi-n">3</strong>
-      <span class="kpi-l" data-i18n="hstat3">Pays</span>
-    </div>
-    <div class="kpi kpi-emerald">
-      <div class="kpi-ico-wrap"><i class="fas fa-heart kpi-ico"></i></div>
-      <strong class="kpi-n">100%</strong>
-      <span class="kpi-l" data-i18n="hstat4">Satisfaction</span>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════ SERVICES ═══════════════════════ -->
-<section id="services" class="s-block">
+<section class="hero">
   <div class="wrap">
-    <header class="s-head reveal">
-      <span class="s-eyebrow" data-i18n="srv_tag">Nos Expertises</span>
-      <h2 class="s-title" data-i18n="srv_title">Des services conçus<br>pour l'excellence</h2>
-      <p class="s-lead" data-i18n="srv_intro">De la conception aux finitions, nous couvrons chaque étape avec passion.</p>
-    </header>
-    <div class="srv-grid">
-      <article class="srv-card reveal" style="--di:0ms">
-        <div class="srv-ico srv-ico-gold"><i class="fas fa-drafting-compass"></i></div>
-        <h3 data-i18n="srv1_title">Architecture</h3>
-        <p data-i18n="srv1_desc">Conception sur mesure, des plans aux permis, avec une vision esthétique unique et durable.</p>
-        <a href="services.html" class="srv-arrow" data-i18n="srv_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
-      </article>
-      <article class="srv-card reveal" style="--di:60ms">
-        <div class="srv-ico srv-ico-emerald"><i class="fas fa-leaf"></i></div>
-        <h3 data-i18n="srv2_title">Construction Écologique</h3>
-        <p data-i18n="srv2_desc">Maîtrise d'œuvre éco-responsable, matériaux durables et solutions bioclimatiques.</p>
-        <a href="services.html" class="srv-arrow" data-i18n="srv_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
-      </article>
-      <article class="srv-card reveal" style="--di:120ms">
-        <div class="srv-ico srv-ico-sky"><i class="fas fa-couch"></i></div>
-        <h3 data-i18n="srv3_title">Architecture Intérieure</h3>
-        <p data-i18n="srv3_desc">Espaces intérieurs alliant fonctionnalité, esthétique raffinée et identité forte.</p>
-        <a href="services.html" class="srv-arrow" data-i18n="srv_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
-      </article>
-      <article class="srv-card reveal" style="--di:0ms">
-        <div class="srv-ico srv-ico-orange"><i class="fas fa-hard-hat"></i></div>
-        <h3 data-i18n="srv4_title">Ingénierie BTP</h3>
-        <p data-i18n="srv4_desc">Études techniques, calculs de structures pour des ouvrages durables et sécurisés.</p>
-        <a href="services.html" class="srv-arrow" data-i18n="srv_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
-      </article>
-      <article class="srv-card reveal" style="--di:60ms">
-        <div class="srv-ico srv-ico-gold"><i class="fas fa-paint-brush"></i></div>
-        <h3 data-i18n="srv5_title">Finitions &amp; Décoration</h3>
-        <p data-i18n="srv5_desc">Finition soignée et décoration haut de gamme pour sublimer chaque espace.</p>
-        <a href="services.html" class="srv-arrow" data-i18n="srv_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
-      </article>
-      <article class="srv-card reveal" style="--di:120ms">
-        <div class="srv-ico srv-ico-emerald"><i class="fas fa-recycle"></i></div>
-        <h3 data-i18n="srv6_title">Art Éco &amp; Upcycling</h3>
-        <p data-i18n="srv6_desc">Œuvres décoratives en matériaux recyclés : tableaux, sculptures, installations.</p>
-        <a href="services.html" class="srv-arrow" data-i18n="srv_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
-      </article>
-      <article class="srv-card reveal" style="--di:0ms">
-        <div class="srv-ico srv-ico-sky"><i class="fas fa-truck"></i></div>
-        <h3 data-i18n="srv7_title">Location Matériaux</h3>
-        <p data-i18n="srv7_desc">Échafaudages, coffrages, outillage avec livraison et assistance technique.</p>
-        <a href="services.html" class="srv-arrow" data-i18n="srv_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
-      </article>
-      <article class="srv-card reveal" style="--di:60ms">
-        <div class="srv-ico srv-ico-orange"><i class="fas fa-building"></i></div>
-        <h3 data-i18n="srv8_title">Finitions ERP</h3>
-        <p data-i18n="srv8_desc">Mise en conformité ERP : sécurité incendie, PMR, signalétique réglementaire.</p>
-        <a href="services.html" class="srv-arrow" data-i18n="srv_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
-      </article>
-      <article class="srv-card reveal" style="--di:120ms">
-        <div class="srv-ico srv-ico-gold"><i class="fas fa-tools"></i></div>
-        <h3 data-i18n="srv9_title">Systèmes Techniques</h3>
-        <p data-i18n="srv9_desc">Électricité, plomberie, climatisation, domotique pour un confort optimal.</p>
-        <a href="services.html" class="srv-arrow" data-i18n="srv_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
-      </article>
-      <article class="srv-card reveal" style="--di:0ms">
-        <div class="srv-ico srv-ico-sky"><i class="fas fa-arrow-up"></i></div>
-        <h3 data-i18n="srv10_title">Montage d'Ascenseurs</h3>
-        <p data-i18n="srv10_desc">Installation, mise en service et maintenance d'ascenseurs pour immeubles résidentiels et commerciaux.</p>
-        <a href="services.html" class="srv-arrow" data-i18n="srv_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
-      </article>
-      <article class="srv-card reveal" style="--di:60ms">
-        <div class="srv-ico srv-ico-emerald"><i class="fas fa-laptop-code"></i></div>
-        <h3 data-i18n="srv11_title">Informatique</h3>
-        <p data-i18n="srv11_desc">Réseaux, serveurs, postes de travail et solutions cloud pour entreprises et particuliers.</p>
-        <a href="services.html" class="srv-arrow" data-i18n="srv_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
-      </article>
-      <article class="srv-card reveal" style="--di:120ms">
-        <div class="srv-ico srv-ico-orange"><i class="fas fa-wifi"></i></div>
-        <h3 data-i18n="srv12_title">Courant Faible</h3>
-        <p data-i18n="srv12_desc">Vidéosurveillance, contrôle d'accès, alarme et câblage structuré pour locaux professionnels.</p>
-        <a href="services.html" class="srv-arrow" data-i18n="srv_more">En savoir plus <i class="fas fa-arrow-right"></i></a>
-      </article>
-    </div>
-    <div class="s-foot reveal">
-      <a href="services.html" class="btn btn-navy" data-i18n="srv_all_btn">Tous nos services</a>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════ PROCESS ═══════════════════════ -->
-<section id="process" class="s-block s-dark">
-  <div class="wrap">
-    <header class="s-head s-head-inv reveal">
-      <span class="s-eyebrow" data-i18n="proc_tag">Notre Méthode</span>
-      <h2 class="s-title" data-i18n="proc_title">Comment nous travaillons</h2>
-    </header>
-    <div class="proc-row">
-      <div class="proc-step reveal" style="--di:0ms">
-        <div class="proc-chip">01</div>
-        <div class="proc-dot"></div>
-        <i class="fas fa-comments proc-icon"></i>
-        <h4 data-i18n="proc1_title">Consultation</h4>
-        <p data-i18n="proc1_desc">Échange approfondi pour cerner votre vision, vos besoins et votre budget.</p>
+    <h1 class="hero__h" data-en="We build excellence across West Africa.">Nous bâtissons l'excellence en Afrique de l'Ouest.</h1>
+    <div class="hero__grid">
+      <div class="hero__text">
+        <p class="lead" data-en="A Lomé startup in civil engineering, ecological construction and interior architecture. From the first sketch to the key handover.">Startup basée à Lomé : ingénierie BTP, construction écologique et architecture intérieure. Du premier croquis à la remise des clés.</p>
+        <div class="hero__cta">
+          <a class="btn btn--accent" href="devis.html" data-en="Request a quote">Demander un devis</a>
+          <a class="btn btn--line" href="projects.html" data-en="See our work">Voir les réalisations</a>
+        </div>
+        <dl class="hero__facts">
+          <div><dt data-en="Based in">Basée à</dt><dd>Avedji Wessomé, Lomé</dd></div>
+          <div><dt data-en="Founded">Fondée en</dt><dd data-en="July 2024">juillet 2024</dd></div>
+          <div><dt data-en="Services">Services</dt><dd data-en="12 trades, one team">12 métiers, une équipe</dd></div>
+        </dl>
       </div>
-      <div class="proc-step reveal" style="--di:120ms">
-        <div class="proc-chip">02</div>
-        <div class="proc-dot"></div>
-        <i class="fas fa-pencil-ruler proc-icon"></i>
-        <h4 data-i18n="proc2_title">Conception</h4>
-        <p data-i18n="proc2_desc">Plans, rendus 3D et sélection des matériaux pour donner vie à votre vision.</p>
-      </div>
-      <div class="proc-step reveal" style="--di:240ms">
-        <div class="proc-chip">03</div>
-        <div class="proc-dot"></div>
-        <i class="fas fa-hard-hat proc-icon"></i>
-        <h4 data-i18n="proc3_title">Réalisation</h4>
-        <p data-i18n="proc3_desc">Exécution rigoureuse par nos équipes qualifiées, suivi transparent et régulier.</p>
-      </div>
-      <div class="proc-step reveal" style="--di:360ms">
-        <div class="proc-chip">04</div>
-        <div class="proc-dot"></div>
-        <i class="fas fa-key proc-icon"></i>
-        <h4 data-i18n="proc4_title">Livraison</h4>
-        <p data-i18n="proc4_desc">Remise des clés avec garantie complète. Votre satisfaction est notre priorité.</p>
+      <div class="sheet">
+        <figure class="fig sheet__tall"><img src="assets/img/immeuble-facade.webp" srcset="assets/img/immeuble-facade-640.webp 640w, assets/img/immeuble-facade.webp 756w" sizes="(min-width: 900px) 40vw, 90vw" width="756" height="1008" alt="Façade d&#x27;un immeuble à revêtement vert, vue depuis la rue" data-en-alt="Facade of a building with green cladding, seen from the street" fetchpriority="high"><figcaption data-en="Green-clad facade">Façade en revêtement vert</figcaption></figure>
+        <div class="sheet__right">
+          <figure class="fig sheet__wide"><img src="assets/img/suite-boiseries.webp" srcset="assets/img/suite-boiseries-640.webp 640w, assets/img/suite-boiseries.webp 1080w" sizes="(min-width: 900px) 50vw, 90vw" width="1080" height="720" alt="Suite aux boiseries géométriques et suspensions dorées" data-en-alt="Suite with geometric wood panelling and brass pendant lights" loading="lazy" decoding="async"><figcaption data-en="Suite, bespoke wood panelling">Suite, boiseries sur mesure</figcaption></figure>
+          <figure class="fig "><img src="assets/img/salon-fauteuil-jaune.webp" srcset="assets/img/salon-fauteuil-jaune-640.webp 640w, assets/img/salon-fauteuil-jaune.webp 1080w" sizes="(min-width: 900px) 25vw, 45vw" width="1080" height="720" alt="Salon avec canapé rond, fauteuil jaune et tableau coloré" data-en-alt="Lounge with a round sofa, yellow armchair and colourful painting" loading="lazy" decoding="async"><figcaption data-en="Lounge">Salon</figcaption></figure>
+          <figure class="fig "><img src="assets/img/salle-de-bain.webp" srcset="assets/img/salle-de-bain-640.webp 640w, assets/img/salle-de-bain.webp 756w" sizes="(min-width: 900px) 25vw, 45vw" width="756" height="1008" alt="Salle de bain avec miroir ovale et vasque sur meuble bleu" data-en-alt="Bathroom with an oval mirror and a basin on a blue cabinet" loading="lazy" decoding="async"><figcaption data-en="Bathroom">Salle de bain</figcaption></figure>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
-<section id="projects" class="s-block s-grey">
+<section class="sec" id="services">
   <div class="wrap">
-    <header class="s-head reveal">
-      <span class="s-eyebrow" data-i18n="proj_tag">Portfolio</span>
-      <h2 class="s-title" data-i18n="proj_title">Nos Réalisations</h2>
-      <p class="s-lead" data-i18n="proj_intro">Chaque projet raconte une histoire unique.</p>
-    </header>
-    <div class="proj-filters reveal">
-      <button class="flt active" data-filter="all" data-i18n="flt_all">Tous</button>
-      <button class="flt" data-filter="residential" data-i18n="flt_res">Résidentiel</button>
-      <button class="flt" data-filter="commercial" data-i18n="flt_com">Commercial</button>
-      <button class="flt" data-filter="interior" data-i18n="flt_int">Intérieur</button>
+    <div class="sec__head">
+      <h2 class="h2" data-en="From design to handover, one team.">De la conception à la remise des clés, une seule équipe.</h2>
+      <p class="sec__lead" data-en="Twelve trades grouped in four stages, so nothing falls between two contractors.">Douze métiers regroupés en quatre étapes, pour que rien ne tombe entre deux prestataires.</p>
     </div>
-    <div class="proj-grid" id="projGrid">
-      <div class="proj-card reveal" data-cat="residential">
-        <img src="assets/ala_build.jpg" alt="Villa Moderne" loading="lazy">
-        <div class="proj-info">
-          <span class="proj-badge" data-i18n="flt_res">Résidentiel</span>
-          <h3>Villa Moderne Avedji</h3>
-          <p>Lomé, Togo · 2024</p>
-        </div>
-      </div>
-      <div class="proj-card reveal" data-cat="commercial">
-        <img src="assets/photo_2026-05-02_20-50-42.jpg" alt="Siège Social" loading="lazy">
-        <div class="proj-info">
-          <span class="proj-badge" data-i18n="flt_com">Commercial</span>
-          <h3>Siège Social Tech Togo</h3>
-          <p>Lomé, Togo · 2023</p>
-        </div>
-      </div>
-      <div class="proj-card reveal" data-cat="interior">
-        <img src="assets/fauteui+deco.jpg" alt="Intérieur" loading="lazy">
-        <div class="proj-info">
-          <span class="proj-badge" data-i18n="flt_int">Intérieur</span>
-          <h3>Bureau Coconut</h3>
-          <p>Lomé, Togo · 2023</p>
-        </div>
-      </div>
-      <div class="proj-card reveal" data-cat="residential">
-        <img src="assets/photo_2026-05-02_20-50-41.jpg" alt="Résidence" loading="lazy">
-        <div class="proj-info">
-          <span class="proj-badge" data-i18n="flt_res">Résidentiel</span>
-          <h3>Résidence Éco-Durable</h3>
-          <p>Lomé, Togo · 2022</p>
-        </div>
-      </div>
-      <div class="proj-card reveal" data-cat="commercial">
-        <img src="assets/ens_chbre.jpg" alt="Complexe" loading="lazy">
-        <div class="proj-info">
-          <span class="proj-badge" data-i18n="flt_com">Commercial</span>
-          <h3>Complexe Hôtelier Accra</h3>
-          <p>Accra, Ghana · 2022</p>
-        </div>
-      </div>
-      <div class="proj-card reveal" data-cat="interior">
-        <img src="assets/lavabo_moderne.jpg" alt="Appartement" loading="lazy">
-        <div class="proj-info">
-          <span class="proj-badge" data-i18n="flt_int">Intérieur</span>
-          <h3>Appartement Minimaliste</h3>
-          <p>Lomé, Togo · 2021</p>
-        </div>
-      </div>
-    </div>
-    <div class="s-foot reveal">
-      <a href="projects.html" class="btn btn-gold" data-i18n="proj_cta">Voir tous nos projets</a>
-    </div>
+    <div class="idx"><div class="idx__row"><h3 class="idx__g" data-en="Design and study">Concevoir et étudier</h3><ul class="idx__list"><li><a href="services.html#concevoir"><span class="idx__t" data-en="Architecture">Architecture</span><span class="idx__d" data-en="Bespoke architectural design from concept to planning approval, with a unique and enduring aesthetic vision.">Conception architecturale sur mesure, des plans aux permis de construire, avec une vision esthétique unique et durable.</span></a></li><li><a href="services.html#concevoir"><span class="idx__t" data-en="Civil engineering">Ingénierie BTP</span><span class="idx__d" data-en="Technical studies, structural calculations and civil engineering solutions for durable, safe and code-compliant structures.">Études techniques, calculs de structures et solutions d'ingénierie du bâtiment et des travaux publics pour des ouvrages durables et sûrs.</span></a></li></ul></div><div class="idx__row"><h3 class="idx__g" data-en="Build">Construire</h3><ul class="idx__list"><li><a href="services.html#construire"><span class="idx__t" data-en="Ecological construction">Construction écologique</span><span class="idx__d" data-en="Eco-responsible construction using sustainable materials, low-impact techniques and bioclimatic solutions.">Maîtrise d'œuvre éco-responsable : matériaux durables, techniques à faible impact environnemental et solutions bioclimatiques.</span></a></li><li><a href="services.html#construire"><span class="idx__t" data-en="ERP finishing works">Finitions ERP</span><span class="idx__d" data-en="Finishing and compliance works for public establishments: fire safety, accessibility, signage and regulatory fit-outs.">Finitions et mise en conformité des établissements recevant du public : sécurité incendie, accessibilité PMR, signalétique.</span></a></li><li><a href="services.html#construire"><span class="idx__t" data-en="Elevator installation">Montage d'ascenseurs</span><span class="idx__d" data-en="Installation, commissioning and maintenance of elevators for residential, commercial and industrial buildings.">Installation, mise en service et maintenance d'ascenseurs pour immeubles résidentiels, commerciaux et industriels.</span></a></li><li><a href="services.html#construire"><span class="idx__t" data-en="Construction equipment rental">Location de matériaux de chantier</span><span class="idx__d" data-en="Scaffolding, formwork, tools and site equipment for individuals and professionals, with delivery and support.">Échafaudages, coffrages, outillages et équipements de chantier pour particuliers et professionnels, avec livraison et assistance.</span></a></li></ul></div><div class="idx__row"><h3 class="idx__g" data-en="Fit out and decorate">Aménager et décorer</h3><ul class="idx__list"><li><a href="services.html#amenager"><span class="idx__t" data-en="Interior architecture">Architecture intérieure</span><span class="idx__d" data-en="Design and fit-out of interior spaces blending functionality, refined aesthetics and strong personal identity.">Conception et aménagement d'espaces intérieurs alliant fonctionnalité, esthétique raffinée et identité forte.</span></a></li><li><a href="services.html#amenager"><span class="idx__t" data-en="Finishing and interior decoration">Finitions et décoration intérieure</span><span class="idx__d" data-en="Meticulous finishing works and high-end decoration: paint, coverings, joinery and accessories to elevate every space.">Finitions soignées et décoration haut de gamme : peintures, revêtements, menuiseries et accessoires pour sublimer chaque espace.</span></a></li><li><a href="services.html#amenager"><span class="idx__t" data-en="Ecological art and upcycling">Art écologique et upcycling</span><span class="idx__d" data-en="Decorative artwork made from recycled materials: paintings, sculptures and installations that beautify while protecting the planet.">Œuvres décoratives créées à partir de matériaux recyclés : tableaux, sculptures et installations qui embellissent en préservant la planète.</span></a></li></ul></div><div class="idx__row"><h3 class="idx__g" data-en="Equip">Équiper</h3><ul class="idx__list"><li><a href="services.html#equiper"><span class="idx__t" data-en="Works and technical systems">Travaux et systèmes techniques</span><span class="idx__d" data-en="Installation and maintenance of building systems: electrical, plumbing, HVAC, home automation and energy equipment.">Installation et maintenance des systèmes techniques : électricité, plomberie, climatisation, domotique et équipements énergétiques.</span></a></li><li><a href="services.html#equiper"><span class="idx__t" data-en="IT and computing">Informatique</span><span class="idx__d" data-en="Network deployment, workstations, servers and cloud solutions tailored to businesses and individuals.">Réseaux, postes de travail, serveurs et solutions cloud adaptés aux besoins des entreprises et des particuliers.</span></a></li><li><a href="services.html#equiper"><span class="idx__t" data-en="Low-voltage systems">Courant faible</span><span class="idx__d" data-en="CCTV, access control, intrusion and fire alarms, structured cabling and fibre optic for professional and residential premises.">Vidéosurveillance, contrôle d'accès, alarmes intrusion et incendie, câblage structuré et fibre optique pour locaux professionnels et résidentiels.</span></a></li></ul></div></div>
+    <p class="sec__more"><a class="btn btn--line" href="services.html" data-en="All services in detail">Détail de tous les services</a></p>
   </div>
 </section>
 
-<!-- ═══════════════════════ BEFORE / AFTER ═══════════════════════ -->
-<section id="before-after" class="s-block">
+<section class="sec sec--dark" id="methode">
   <div class="wrap">
-    <header class="s-head reveal">
-      <span class="s-eyebrow" data-i18n="ba_tag">Transformation</span>
-      <h2 class="s-title" data-i18n="ba_title">Avant / Après</h2>
-      <p class="s-lead" data-i18n="ba_intro">Glissez pour découvrir la transformation.</p>
-    </header>
-    <div class="ba-wrap reveal" id="baSlider">
-      <div class="ba-after">
-        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&q=80" alt="Après" loading="lazy">
-        <span class="ba-tag ba-tag-r" data-i18n="ba_after">Après</span>
-      </div>
-      <div class="ba-before" id="baBefore">
-        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200&q=80" alt="Avant" id="baBeforeImg" loading="lazy">
-        <span class="ba-tag ba-tag-l" data-i18n="ba_before">Avant</span>
-      </div>
-      <div class="ba-handle" id="baHandle">
-        <div class="ba-rail"></div>
-        <div class="ba-knob"><i class="fas fa-chevron-left"></i><i class="fas fa-chevron-right"></i></div>
-        <div class="ba-rail"></div>
-      </div>
-      <p class="ba-hint" data-i18n="ba_hint">← Glissez pour comparer →</p>
+    <div class="sec__head">
+      <h2 class="h2" data-en="How we work">Comment nous travaillons</h2>
+      <p class="sec__lead" data-en="Four stages, each with a clear outcome for you.">Quatre étapes, chacune avec un résultat clair pour vous.</p>
     </div>
+    <ol class="steps"><li class="steps__i"><span class="steps__n">1</span><h3 data-en="Consultation">Consultation</h3><p data-en="In-depth discussion to understand your vision, needs and budget.">Échange approfondi pour cerner votre vision, vos besoins et votre budget.</p></li><li class="steps__i"><span class="steps__n">2</span><h3 data-en="Design">Conception</h3><p data-en="Architectural plans, 3D renders and material selection to bring your project to life with precision.">Plans architecturaux, rendus 3D et sélection des matériaux pour donner vie à votre projet avec précision.</p></li><li class="steps__i"><span class="steps__n">3</span><h3 data-en="Construction">Réalisation</h3><p data-en="Rigorous execution by our teams, with transparent and regular site monitoring.">Exécution rigoureuse par nos équipes, avec un suivi de chantier transparent et régulier.</p></li><li class="steps__i"><span class="steps__n">4</span><h3 data-en="Handover">Livraison</h3><p data-en="Key handover and support after delivery.">Remise des clés et accompagnement après livraison.</p></li></ol>
   </div>
 </section>
 
-<!-- ═══════════════════════ STATS ═══════════════════════ -->
-<section id="stats" class="s-stats">
+<section class="sec">
+  <div class="wrap split">
+    <div class="split__text">
+      <h2 class="h2" data-en="Why clients choose ARCHIRAM">Pourquoi nous choisir</h2>
+      <div class="pills"><div class="pill"><h3 data-en="A single point of contact">Un seul interlocuteur</h3><p data-en="Civil engineering, ecological construction and interior architecture under one roof, for coherent projects.">Ingénierie BTP, construction écologique et architecture intérieure réunies sous un même toit, pour des projets cohérents.</p></div><div class="pill"><h3 data-en="Sustainable materials">Matériaux durables</h3><p data-en="A careful selection of durable, bio-based and eco-responsible materials.">Une sélection rigoureuse de matériaux durables, biosourcés et éco-responsables.</p></div><div class="pill"><h3 data-en="Deadlines and budget kept">Délais et budget tenus</h3><p data-en="Agreed deadlines and budget respected, with transparent site monitoring and regular reporting.">Respect des délais et du budget convenus, avec un suivi de chantier transparent et un compte rendu régulier.</p></div></div>
+    </div>
+    <div class="split__media"><figure class="fig "><img src="assets/img/suite-baie-vitree.webp" srcset="assets/img/suite-baie-vitree-640.webp 640w, assets/img/suite-baie-vitree.webp 1080w" sizes="(min-width: 900px) 45vw, 90vw" width="1080" height="720" alt="Suite avec baie vitrée et baignoire bleue" data-en-alt="Suite with a glazed bay and a blue bathtub" loading="lazy" decoding="async"><figcaption data-en="Suite with glazed bay">Suite avec baie vitrée</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="sec sec--tint">
   <div class="wrap">
-    <div class="stats-row">
-      <div class="stat-box stat-gold reveal" style="--di:0ms">
-        <i class="fas fa-award"></i>
-        <div><span class="stat-num" data-target="10">0</span><span class="stat-suf">+</span></div>
-        <p data-i18n="stat1">Ans d'expertise</p>
-      </div>
-      <div class="stat-box stat-sky reveal" style="--di:100ms">
-        <i class="fas fa-building"></i>
-        <div><span class="stat-num" data-target="20">0</span><span class="stat-suf">+</span></div>
-        <p data-i18n="stat2">Projets réalisés</p>
-      </div>
-      <div class="stat-box stat-orange reveal" style="--di:200ms">
-        <i class="fas fa-globe-africa"></i>
-        <div><span class="stat-num" data-target="3">0</span></div>
-        <p data-i18n="stat3">Pays d'intervention</p>
-      </div>
-      <div class="stat-box stat-emerald reveal" style="--di:300ms">
-        <i class="fas fa-heart"></i>
-        <div><span class="stat-num" data-target="100">0</span><span class="stat-suf">%</span></div>
-        <p data-i18n="stat4">Clients satisfaits</p>
+    <div class="sec__head sec__head--row">
+      <h2 class="h2" data-en="Recent work">Réalisations récentes</h2>
+      <a class="btn btn--line" href="projects.html" data-en="All projects">Toutes les réalisations</a>
+    </div>
+    <div class="trio">
+      <figure class="fig "><img src="assets/img/immeuble-facade-large.webp" srcset="assets/img/immeuble-facade-large-640.webp 640w, assets/img/immeuble-facade-large.webp 1008w" sizes="(min-width: 900px) 33vw, 90vw" width="1008" height="756" alt="Immeuble à façade verte et balcons, vu en contre-plongée" data-en-alt="Building with a green facade and balconies, seen from below" loading="lazy" decoding="async"><figcaption data-en="Building, facade">Immeuble, façade</figcaption></figure>
+      <figure class="fig "><img src="assets/img/suite-lit.webp" srcset="assets/img/suite-lit-640.webp 640w, assets/img/suite-lit.webp 720w" sizes="(min-width: 900px) 33vw, 90vw" width="720" height="1080" alt="Suite avec lit, tête de lit boisée et chemin de lit en wax" data-en-alt="Suite with bed, wood-panelled headboard and wax-print bed runner" loading="lazy" decoding="async"><figcaption data-en="Suite, bed and panelling">Suite, lit et boiseries</figcaption></figure>
+      <figure class="fig "><img src="assets/img/serrure-porte-vitree.webp" srcset="assets/img/serrure-porte-vitree-640.webp 640w, assets/img/serrure-porte-vitree.webp 809w" sizes="(min-width: 900px) 33vw, 90vw" width="809" height="1080" alt="Serrure connectée à empreinte sur une porte vitrée" data-en-alt="Fingerprint smart lock on a glazed door" loading="lazy" decoding="async"><figcaption data-en="Smart lock">Serrure connectée</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="cta">
+  <div class="wrap cta__in">
+    <h2 class="cta__h" data-en="Let&#x27;s talk about your project">Parlons de votre projet</h2>
+    <div class="cta__side">
+      <p data-en="A first conversation is free and without obligation. Tell us what you have in mind.">Premier échange gratuit et sans engagement. Dites-nous ce que vous envisagez.</p>
+      <div class="cta__row">
+        <a class="btn btn--accent" href="devis.html" data-en="Request a free quote">Demander un devis gratuit</a>
+        <a class="btn btn--light" href="https://wa.me/22898067744" target="_blank" rel="noopener" data-en="Write on WhatsApp">Écrire sur WhatsApp</a>
       </div>
     </div>
   </div>
 </section>
-
-<!-- ═══════════════════════ TESTIMONIALS ═══════════════════════ -->
-<section id="testimonials" class="s-block s-grey">
-  <div class="wrap">
-    <header class="s-head reveal">
-      <span class="s-eyebrow" data-i18n="testi_tag">Témoignages</span>
-      <h2 class="s-title" data-i18n="testi_title">Ce que disent nos clients</h2>
-    </header>
-    <div class="testi-area" id="testiTrack">
-      <div class="testi-slide active">
-        <blockquote>
-          <div class="testi-stars">★★★★★</div>
-          <p class="testi-text" data-i18n="t1_quote">"ARCHIRAM BUILDING a transformé notre vision en réalité. Un professionnalisme remarquable et une attention aux détails exceptionnelle."</p>
-          <footer class="testi-who">
-            <div class="testi-av testi-av-gold">K</div>
-            <div>
-              <strong>Kofi Mensah</strong>
-              <span data-i18n="t1_role">Entrepreneur, Accra</span>
-            </div>
-          </footer>
-        </blockquote>
-      </div>
-      <div class="testi-slide">
-        <blockquote>
-          <div class="testi-stars">★★★★★</div>
-          <p class="testi-text" data-i18n="t2_quote">"De la conception aux finitions, l'équipe ALA a su comprendre et sublimer notre projet. Je recommande à 100%."</p>
-          <footer class="testi-who">
-            <div class="testi-av testi-av-sky">A</div>
-            <div>
-              <strong>Afi Mensah</strong>
-              <span data-i18n="t2_role">Directrice, Lomé</span>
-            </div>
-          </footer>
-        </blockquote>
-      </div>
-      <div class="testi-slide">
-        <blockquote>
-          <div class="testi-stars">★★★★★</div>
-          <p class="testi-text" data-i18n="t3_quote">"Notre siège social est devenu une carte de visite architecturale. ALA maîtrise la fusion entre fonctionnalité et esthétique."</p>
-          <footer class="testi-who">
-            <div class="testi-av testi-av-orange">E</div>
-            <div>
-              <strong>Edem Kodjo</strong>
-              <span data-i18n="t3_role">PDG, Lomé</span>
-            </div>
-          </footer>
-        </blockquote>
-      </div>
+</main>
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <img class="brand__img brand__img--light" src="assets/logo.png" width="600" height="230" alt="ARCHIRAM BUILDING" loading="lazy">
+      <img class="brand__img brand__img--dark" src="assets/logo-on-dark.png" width="600" height="230" alt="" aria-hidden="true" loading="lazy">
+      <p data-en="Architecture, construction, interiors and technical systems in Lomé.">Architecture, construction, aménagement et systèmes techniques à Lomé.</p>
     </div>
-    <div class="testi-nav reveal">
-      <button id="tPrev" class="t-ctrl" aria-label="Précédent"><i class="fas fa-arrow-left"></i></button>
-      <div class="t-pips">
-        <span class="t-pip active"></span>
-        <span class="t-pip"></span>
-        <span class="t-pip"></span>
-      </div>
-      <button id="tNext" class="t-ctrl" aria-label="Suivant"><i class="fas fa-arrow-right"></i></button>
+    <div><h2 class="foot__h" data-en="Pages">Pages</h2><ul class="foot__list"><li><a href="index.html" data-en="Home">Accueil</a></li><li><a href="services.html" data-en="Services">Services</a></li><li><a href="projects.html" data-en="Projects">Réalisations</a></li><li><a href="about.html" data-en="About">À propos</a></li><li><a href="contact.html" data-en="Contact">Contact</a></li><li><a href="devis.html" data-en="Free quote">Devis gratuit</a></li></ul></div>
+    <div><h2 class="foot__h" data-en="Services">Services</h2><ul class="foot__list"><li><a href="services.html#concevoir" data-en="Design and study">Concevoir et étudier</a></li><li><a href="services.html#construire" data-en="Build">Construire</a></li><li><a href="services.html#amenager" data-en="Fit out and decorate">Aménager et décorer</a></li><li><a href="services.html#equiper" data-en="Equip">Équiper</a></li></ul></div>
+    <div>
+      <h2 class="foot__h">Contact</h2>
+      <ul class="foot__list">
+        <li><a href="https://wa.me/22898067744" rel="noopener">+228 98 06 77 44</a></li>
+        <li><a href="mailto:binaeltoudeka@gmail.com">binaeltoudeka@gmail.com</a></li>
+        <li><a href="mailto:archi.hiram@outlook.fr">archi.hiram@outlook.fr</a></li>
+        <li><a href="https://instagram.com/alabuilding.tg" rel="noopener" target="_blank">@alabuilding.tg</a></li>
+        <li>Avedji Wessomé, Lomé, Togo</li>
+      </ul>
     </div>
   </div>
-</section>
-
-<!-- ═══════════════════════ PARTNERS ═══════════════════════ -->
-<section id="partners" class="s-partners">
-  <div class="wrap">
-    <p class="partners-title reveal" data-i18n="partners_label">Ils nous font confiance</p>
-    <div class="partners-belt">
-      <div class="partners-track" id="partnersTrack">
-        <span class="ptner"><i class="fas fa-city"></i> Résidence Avedji</span>
-        <span class="ptner"><i class="fas fa-hospital"></i> Cabinet Médical Bé</span>
-        <span class="ptner"><i class="fas fa-home"></i> Villa Tokoin</span>
-        <span class="ptner"><i class="fas fa-school"></i> Complexe Scolaire Agbata</span>
-        <span class="ptner"><i class="fas fa-hotel"></i> Boutique Hôtel Lomé</span>
-        <span class="ptner"><i class="fas fa-key"></i> Immobilier Kégué</span>
-        <span class="ptner"><i class="fas fa-landmark"></i> Centre Afrikana</span>
-        <span class="ptner"><i class="fas fa-building"></i> Résidence Accra Nord</span>
-        <span class="ptner"><i class="fas fa-city"></i> Résidence Avedji</span>
-        <span class="ptner"><i class="fas fa-hospital"></i> Cabinet Médical Bé</span>
-        <span class="ptner"><i class="fas fa-home"></i> Villa Tokoin</span>
-        <span class="ptner"><i class="fas fa-school"></i> Complexe Scolaire Agbata</span>
-        <span class="ptner"><i class="fas fa-hotel"></i> Boutique Hôtel Lomé</span>
-        <span class="ptner"><i class="fas fa-key"></i> Immobilier Kégué</span>
-        <span class="ptner"><i class="fas fa-landmark"></i> Centre Afrikana</span>
-        <span class="ptner"><i class="fas fa-building"></i> Résidence Accra Nord</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════ VIDEO ═══════════════════════ -->
-<section id="video" class="s-block s-grey">
-  <div class="wrap">
-    <header class="s-head reveal">
-      <span class="s-eyebrow" data-i18n="vid_tag">En Images</span>
-      <h2 class="s-title" data-i18n="vid_title">Notre savoir-faire en vidéo</h2>
-    </header>
-    <div class="vid-box reveal">
-      <div class="vid-thumb" id="videoThumb">
-        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&q=80" alt="Vidéo ARCHIRAM" loading="lazy">
-        <button class="vid-btn" id="videoPlay" aria-label="Lire">
-          <i class="fas fa-play"></i>
-        </button>
-      </div>
-      <iframe id="videoFrame" src="" data-src="https://www.youtube.com/embed/ScMzIvxBSi4?autoplay=1"
-        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen style="display:none;width:100%;height:100%;position:absolute;inset:0;"></iframe>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════ CONTACT ═══════════════════════ -->
-<section id="contact" class="s-block">
-  <div class="wrap">
-    <div class="contact-layout">
-      <!-- Info -->
-      <div class="contact-info reveal">
-        <span class="s-eyebrow" data-i18n="contact_tag">Contact</span>
-        <h2 class="s-title" data-i18n="contact_title">Parlons de votre projet</h2>
-        <p class="s-lead" data-i18n="contact_sub">Chaque grand projet commence par une conversation.</p>
-
-        <ul class="contact-list">
-          <li>
-            <div class="ci-icon ci-gold"><i class="fas fa-map-marker-alt"></i></div>
-            <div><strong data-i18n="cd_addr">Adresse</strong><span>Avedji Wessomé, Lomé, Togo</span></div>
-          </li>
-          <li>
-            <div class="ci-icon ci-sky"><i class="fab fa-whatsapp"></i></div>
-            <div><strong>WhatsApp</strong><a href="https://wa.me/22898067744" target="_blank" rel="noopener">+228 98 06 77 44</a></div>
-          </li>
-          <li>
-            <div class="ci-icon ci-orange"><i class="fas fa-envelope"></i></div>
-            <div>
-              <strong>Email</strong>
-              <a href="mailto:binaeltoudeka@gmail.com">binaeltoudeka@gmail.com</a>
-              <a href="mailto:archi.hiram@outlook.fr">archi.hiram@outlook.fr</a>
-            </div>
-          </li>
-          <li>
-            <div class="ci-icon ci-emerald"><i class="fas fa-clock"></i></div>
-            <div><strong data-i18n="cd_hours">Horaires</strong><span data-i18n="cd_hours_val">Lun – Sam : 8h – 18h</span></div>
-          </li>
-        </ul>
-
-        <div class="contact-socials">
-          <a href="#" class="soc-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-          <a href="https://www.instagram.com/alabuilding.tg" target="_blank" rel="noopener" class="soc-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="#" class="soc-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="https://wa.me/22898067744" target="_blank" rel="noopener" class="soc-btn soc-wa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-        </div>
-      </div>
-
-      <!-- Form -->
-      <div class="contact-form-box reveal">
-        <div class="form-top">
-          <p class="form-heading" data-i18n="form_title">Envoyez-nous un message</p>
-          <span class="form-badge" data-i18n="form_sub">Réponse sous 24h</span>
-        </div>
-        <form id="contactForm" novalidate>
-          <div class="f-row">
-            <div class="f-group">
-              <label for="f-name" data-i18n="f_name">Nom complet *</label>
-              <input type="text" id="f-name" name="name" required autocomplete="name" placeholder="Votre nom">
-            </div>
-            <div class="f-group">
-              <label for="f-phone" data-i18n="f_phone">Téléphone *</label>
-              <input type="tel" id="f-phone" name="phone" required autocomplete="tel" placeholder="+228 XX XX XX XX">
-            </div>
-          </div>
-          <div class="f-group">
-            <label for="f-email" data-i18n="f_email">Email</label>
-            <input type="email" id="f-email" name="email" autocomplete="email" placeholder="votre@email.com">
-          </div>
-          <div class="f-group">
-            <label for="f-type" data-i18n="f_type">Type de projet *</label>
-            <select id="f-type" name="type" required>
-              <option value="" data-i18n="f_type_ph">Sélectionnez un type</option>
-              <option value="Architecture" data-i18n="f_t1">Architecture</option>
-              <option value="Construction Écologique" data-i18n="f_t2">Construction Écologique</option>
-              <option value="Architecture Intérieure" data-i18n="f_t3">Architecture Intérieure</option>
-              <option value="Ingénierie BTP" data-i18n="f_t4">Ingénierie BTP</option>
-              <option value="Finitions & Décoration" data-i18n="f_t5">Finitions &amp; Décoration</option>
-              <option value="Art Éco & Upcycling" data-i18n="f_t6">Art Éco &amp; Upcycling</option>
-              <option value="Location Matériaux" data-i18n="f_t7">Location Matériaux</option>
-              <option value="Finitions ERP" data-i18n="f_t8">Finitions ERP</option>
-              <option value="Travaux & Systèmes" data-i18n="f_t9">Travaux &amp; Systèmes</option>
-              <option value="Autre" data-i18n="f_t10">Autre</option>
-            </select>
-          </div>
-          <div class="f-group">
-            <label for="f-msg" data-i18n="f_msg">Message *</label>
-            <textarea id="f-msg" name="message" required rows="5" placeholder="Décrivez votre projet..."></textarea>
-          </div>
-          <button type="submit" class="btn btn-gold btn-full" id="submitBtn">
-            <i class="fab fa-whatsapp"></i>
-            <span data-i18n="f_submit">Envoyer via WhatsApp</span>
-          </button>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════ CTA BANNER ═══════════════════════ -->
-<section id="cta-section" class="s-cta">
-  <div class="wrap">
-    <div class="cta-box reveal">
-      <span class="s-eyebrow" data-i18n="cta_tag">Prêt à démarrer ?</span>
-      <h2 data-i18n="cta_title">Votre projet mérite le meilleur</h2>
-      <p data-i18n="cta_sub">Devis personnalisé et gratuit en quelques minutes.</p>
-      <div class="cta-btns">
-        <a href="devis.html" class="btn btn-gold" data-i18n="cta_btn1">Devis gratuit</a>
-        <a href="contact.html" class="btn btn-outline" data-i18n="cta_btn2">Nous contacter</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
-<footer id="footer">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <img src="assets/LOGO Archi.png" alt="ARCHIRAM BUILDING">
-        <p data-i18n="footer_tag">Architecture. Construction. Excellence.</p>
-        <span><i class="fas fa-map-marker-alt"></i> Avedji Wessomé, Lomé, Togo</span>
-        <div class="foot-socials">
-          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-          <a href="https://www.instagram.com/alabuilding.tg" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="https://wa.me/22898067744" target="_blank" rel="noopener" class="foot-wa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-        </div>
-      </div>
-      <div class="foot-col">
-        <p class="foot-heading" data-i18n="footer_nav">Navigation</p>
-        <ul>
-          <li><a href="services.html" data-i18n="nav_services">Services</a></li>
-          <li><a href="projects.html" data-i18n="nav_projects">Projets</a></li>
-          <li><a href="about.html"    data-i18n="nav_about">À Propos</a></li>
-          <li><a href="contact.html"  data-i18n="nav_contact">Contact</a></li>
-          <li><a href="devis.html"    data-i18n="nav_cta">Devis gratuit</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <p class="foot-heading" data-i18n="footer_srv">Services</p>
-        <ul>
-          <li><a href="services.html" data-i18n="srv1_title">Architecture</a></li>
-          <li><a href="services.html" data-i18n="srv2_title">Construction Écologique</a></li>
-          <li><a href="services.html" data-i18n="srv3_title">Architecture Intérieure</a></li>
-          <li><a href="services.html" data-i18n="srv4_title">Ingénierie BTP</a></li>
-          <li><a href="services.html" data-i18n="srv6_title">Art Éco &amp; Upcycling</a></li>
-        </ul>
-      </div>
-      <div class="foot-col">
-        <p class="foot-heading">Contact</p>
-        <a href="https://wa.me/22898067744" class="foot-wa-link" target="_blank" rel="noopener">
-          <i class="fab fa-whatsapp"></i> +228 98 06 77 44
-        </a>
-        <a href="mailto:binaeltoudeka@gmail.com" class="foot-mail">binaeltoudeka@gmail.com</a>
-        <a href="mailto:archi.hiram@outlook.fr"  class="foot-mail">archi.hiram@outlook.fr</a>
-        <a href="devis.html" class="foot-cta" data-i18n="nav_cta">Devis gratuit <i class="fas fa-arrow-right"></i></a>
-      </div>
-    </div>
-    <div class="foot-bar">
-      <p>© 2026 ARCHIRAM BUILDING – Archiram Link Africa. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
-      <a href="politique-confidentialite.html">Politique de confidentialité</a>
-    </div>
+  <div class="wrap foot__legal">
+    <p>© 2026 ARCHIRAM BUILDING, Archiram Link Africa. <span data-en="All rights reserved.">Tous droits réservés.</span></p>
+    <a href="politique-confidentialite.html" data-en="Privacy policy">Politique de confidentialité</a>
   </div>
 </footer>
-
-<!-- WhatsApp flottant -->
-<a href="https://wa.me/22898067744?text=Bonjour%20ARCHIRAM%20BUILDING%2C%20je%20voudrais%20des%20informations." class="wa-fab" target="_blank" rel="noopener" aria-label="WhatsApp">
-  <i class="fab fa-whatsapp"></i>
-  <span class="wa-label" data-i18n="wa_tip">Discutons sur WhatsApp</span>
-</a>
-
-<!-- Retour haut -->
-<button id="back-top" aria-label="Retour en haut"><i class="fas fa-arrow-up"></i></button>
-
-<script src="script.js"></script>
+<a class="wa" href="https://wa.me/22898067744" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg><span data-en="Chat on WhatsApp">Écrire sur WhatsApp</span></a>
+<script src="script.js" defer></script>
 </body>
 </html>

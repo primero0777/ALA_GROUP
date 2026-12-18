@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /font-preview.html
 
 Sitemap: https://alabuilding.com/sitemap.xml
