@@ -1,371 +1,120 @@
 <!DOCTYPE html>
 <html lang="fr" data-theme="light">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Devis gratuit ARCHIRAM BUILDING — Obtenez une estimation personnalisée pour votre projet de construction ou rénovation.">
-  <title>Devis Gratuit — ARCHIRAM BUILDING</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Oswald:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
-  <!-- Favicons — tous navigateurs -->
-  <link rel="icon" type="image/png" sizes="32x32"  href="assets/LOGO Archi.png">
-  <link rel="icon" type="image/png" sizes="16x16"  href="assets/LOGO Archi.png">
-  <link rel="icon" type="image/png" sizes="96x96"  href="assets/LOGO Archi.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/LOGO Archi.png">
-  <link rel="apple-touch-icon" sizes="180x180"     href="assets/LOGO Archi.png">
-  <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#141414">
-  <meta name="msapplication-TileColor" content="#141414">
-  <meta name="msapplication-TileImage" content="assets/LOGO Archi.png">
-  <meta name="msapplication-config" content="none">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Free quote | ARCHIRAM BUILDING">Devis gratuit | ARCHIRAM BUILDING</title>
+<meta name="description" content="Demandez un devis gratuit à ARCHIRAM BUILDING en trois étapes : type de projet, détails, coordonnées." data-en-content="Request a free quote from ARCHIRAM BUILDING in three steps: project type, details, contact.">
+<meta name="theme-color" content="#F1F2EE">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Devis gratuit | ARCHIRAM BUILDING">
+<meta property="og:description" content="Demandez un devis gratuit à ARCHIRAM BUILDING en trois étapes : type de projet, détails, coordonnées.">
+<meta property="og:image" content="https://alabuilding.com/assets/img/immeuble-facade-large.webp">
+<meta property="og:url" content="https://alabuilding.com/devis.html">
+<link rel="icon" type="image/png" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('ala-theme');document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}</script>
 </head>
 <body>
-
-<script>
-window.PAGE_LANG = {
-  fr: {
-    nav_home:'Accueil', nav_services:'Services', nav_projects:'Projets', nav_about:'À Propos', nav_contact:'Contact', nav_cta:'Devis gratuit',
-    dv_title:'Votre <span>Devis</span> Gratuit',
-    dv_sub:'3 étapes simples pour recevoir une estimation personnalisée sous 48h.',
-    step1:'Type de projet', step2:'Détails', step3:'Vos coordonnées',
-    s1_title:'Quel type de projet ?', s1_sub:'Sélectionnez la nature de votre projet.',
-    t1:'Architecture', t2:'Construction Écologique', t3:'Architecture Intérieure', t4:'Ingénierie BTP', t5:'Finitions &amp; Décoration', t6:'Art Éco &amp; Upcycling', t7:'Location Matériaux', t8:'Finitions ERP', t9:'Travaux &amp; Systèmes', t10:'Autre',
-    s2_title:'Détails du projet', s2_sub:'Aidez-nous à mieux comprendre votre besoin.',
-    budget_title:'Quel est votre budget estimé ?',
-    b1_price:'< 5 000 000 FCFA', b1_desc:'Petit projet / Rénovation partielle',
-    b2_price:'5M – 15M FCFA', b2_desc:'Maison individuelle / Appartement',
-    b3_price:'15M – 50M FCFA', b3_desc:'Villa haut de gamme / Immeuble',
-    b4_price:'> 50M FCFA', b4_desc:'Grand projet commercial / Complexe',
-    timeline_lbl:'Délai souhaité de démarrage', tl1:'Immédiatement', tl2:'Dans 3 mois', tl3:'Dans 6 mois', tl4:'Dans 1 an et +',
-    desc_lbl:'Description du projet *',
-    desc_ph:'Décrivez votre projet en quelques lignes : superficie souhaitée, nombre de pièces, style architectural, contraintes particulières...',
-    s3_title:'Vos coordonnées', s3_sub:'Comment pouvons-nous vous joindre ?',
-    f_name:'Nom complet *', f_phone:'Téléphone / WhatsApp *', f_email:'Email',
-    f_city:'Ville / Localité *', btn_next:'Continuer', btn_prev:'Retour', btn_submit:'Envoyer ma demande <i class="fab fa-whatsapp"></i>',
-    ok_title:'Demande envoyée !',
-    ok_sub:'Votre demande de devis a bien été transmise. Notre équipe vous contactera dans les 48 heures.'
-  },
-  en: {
-    nav_home:'Home', nav_services:'Services', nav_projects:'Projects', nav_about:'About', nav_contact:'Contact', nav_cta:'Free Quote',
-    dv_title:'Your Free <span>Quote</span>',
-    dv_sub:'3 simple steps to receive a personalised estimate within 48 hours.',
-    step1:'Project type', step2:'Details', step3:'Your details',
-    s1_title:'What type of project?', s1_sub:'Select the nature of your project.',
-    t1:'Architecture', t2:'Ecological Construction', t3:'Interior Architecture', t4:'Civil Engineering', t5:'Finishing &amp; Decoration', t6:'Eco Art &amp; Upcycling', t7:'Equipment Rental', t8:'ERP Finishing', t9:'Technical Works', t10:'Other',
-    s2_title:'Project details', s2_sub:'Help us better understand your needs.',
-    budget_title:'What is your estimated budget?',
-    b1_price:'< 5,000,000 FCFA', b1_desc:'Small project / Partial renovation',
-    b2_price:'5M – 15M FCFA', b2_desc:'Individual house / Apartment',
-    b3_price:'15M – 50M FCFA', b3_desc:'High-end villa / Building',
-    b4_price:'> 50M FCFA', b4_desc:'Large commercial project / Complex',
-    timeline_lbl:'Desired start timeline', tl1:'Immediately', tl2:'Within 3 months', tl3:'Within 6 months', tl4:'In 1 year+',
-    desc_lbl:'Project description *',
-    desc_ph:'Describe your project: desired area, number of rooms, architectural style, special constraints...',
-    s3_title:'Your contact details', s3_sub:'How can we reach you?',
-    f_name:'Full name *', f_phone:'Phone / WhatsApp *', f_email:'Email',
-    f_city:'City / Location *', btn_next:'Continue', btn_prev:'Back', btn_submit:'Send my request <i class="fab fa-whatsapp"></i>',
-    ok_title:'Request sent!',
-    ok_sub:'Your quote request has been submitted. Our team will contact you within 48 hours.'
-  }
-};
-</script>
-
-<!-- Navbar -->
-<nav id="navbar">
-  <div class="nav-container">
-    <a href="index.html" class="nav-logo"><img src="assets/LOGO Archi.png" alt="ARCHIRAM BUILDING"></a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="index.html" class="nav-link" data-i18n="nav_home">Accueil</a></li>
-      <li><a href="services.html" class="nav-link" data-i18n="nav_services">Services</a></li>
-      <li><a href="projects.html" class="nav-link" data-i18n="nav_projects">Projets</a></li>
-      <li><a href="about.html" class="nav-link" data-i18n="nav_about">À Propos</a></li>
-      <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact</a></li>
-    </ul>
-    <div class="nav-actions">
-      <button class="lang-btn" id="langToggle"><span id="langLabel">EN</span></button>
-      <button class="theme-btn" id="themeToggle"><i class="fas fa-moon" id="themeIcon"></i></button>
-      <a href="devis.html" class="nav-cta" data-i18n="nav_cta">Devis gratuit</a>
-      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+<a class="skip" href="#main" data-en="Skip to content">Aller au contenu</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol><symbol id="i-whatsapp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-5A9 9 0 1 1 8 19.4z"/><path d="M9 9.5c.5 2 2.5 4 5 5"/></symbol><symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></symbol></defs></svg>
+<header class="top" id="top">
+  <div class="top__bar wrap">
+    <a class="brand" href="index.html" aria-label="ARCHIRAM BUILDING">
+      <img class="brand__img brand__img--light" src="assets/logo.png" width="600" height="230" alt="ARCHIRAM BUILDING">
+      <img class="brand__img brand__img--dark" src="assets/logo-on-dark.png" width="600" height="230" alt="" aria-hidden="true">
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale" data-en-aria-label="Main navigation">
+      <ul class="nav__list"><li><a href="index.html" data-en="Home">Accueil</a></li><li><a href="services.html" data-en="Services">Services</a></li><li><a href="projects.html" data-en="Projects">Réalisations</a></li><li><a href="about.html" data-en="About">À propos</a></li><li><a href="contact.html" data-en="Contact">Contact</a></li><li class="nav__devis"><a href="devis.html" data-en="Free quote">Devis gratuit</a></li></ul>
+    </nav>
+    <div class="top__tools">
+      <button class="tool" id="langBtn" type="button" aria-label="Changer de langue" data-en-aria-label="Switch language"><span id="langLabel">EN</span></button>
+      <button class="tool" id="themeBtn" type="button" aria-label="Changer de thème" data-en-aria-label="Switch theme"><svg class="ico ico--moon" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg><svg class="ico ico--sun" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg></button>
+      <a class="btn btn--accent top__cta" href="devis.html" data-en="Free quote">Devis gratuit</a>
+      <button class="tool tool--menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-en-aria-label="Menu"><svg class="ico ico--open" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="ico ico--close" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button>
     </div>
   </div>
-</nav>
-
-<!-- Wizard Hero -->
-<div class="wizard-hero">
-  <div class="container">
-    <h1 data-i18n="dv_title">Votre <span>Devis</span> Gratuit</h1>
-    <p data-i18n="dv_sub">3 étapes simples pour recevoir une estimation personnalisée sous 48h.</p>
+</header>
+<main id="main">
+<section class="phead">
+  <div class="wrap phead__in">
+    <h1 class="phead__h" data-en="Request a quote">Demander un devis</h1>
+    <p class="phead__lead" data-en="Three short steps. Your request goes to our WhatsApp, ready to send.">Trois étapes courtes. Votre demande part sur notre WhatsApp, prête à envoyer.</p>
   </div>
-</div>
-
-<!-- Wizard Body -->
-<div class="wizard-body container">
-
-  <!-- Steps indicator -->
-  <div class="w-steps" id="wSteps">
-    <div class="w-step active" data-step="1">
-      <div class="w-num">1</div>
-      <p class="w-lbl" data-i18n="step1">Type</p>
+</section>
+<section class="sec"><div class="wrap wiz">
+  <ol class="wiz__steps" aria-label="Étapes" data-en-aria-label="Steps">
+    <li class="is-on" data-step="1"><span>1</span><b data-en="Project">Projet</b></li>
+    <li data-step="2"><span>2</span><b data-en="Details">Détails</b></li>
+    <li data-step="3"><span>3</span><b data-en="Contact">Contact</b></li>
+  </ol>
+  <form id="devisForm" novalidate>
+    <fieldset class="wiz__pane" data-pane="1">
+      <legend class="h2" data-en="What kind of project?">Quel type de projet ?</legend>
+      <div class="opts"><label class="opt"><input type="radio" name="ptype" value="0" required><span data-en="Architecture">Architecture</span></label><label class="opt"><input type="radio" name="ptype" value="1" required><span data-en="Ecological construction">Construction écologique</span></label><label class="opt"><input type="radio" name="ptype" value="2" required><span data-en="Interior architecture">Architecture intérieure</span></label><label class="opt"><input type="radio" name="ptype" value="3" required><span data-en="Civil engineering">Ingénierie BTP</span></label><label class="opt"><input type="radio" name="ptype" value="4" required><span data-en="Finishing and decoration">Finitions et décoration</span></label><label class="opt"><input type="radio" name="ptype" value="5" required><span data-en="Eco art and upcycling">Art écologique et upcycling</span></label><label class="opt"><input type="radio" name="ptype" value="6" required><span data-en="Equipment rental">Location de matériaux</span></label><label class="opt"><input type="radio" name="ptype" value="7" required><span data-en="ERP finishing">Finitions ERP</span></label><label class="opt"><input type="radio" name="ptype" value="8" required><span data-en="Technical works and systems">Travaux et systèmes techniques</span></label><label class="opt"><input type="radio" name="ptype" value="9" required><span data-en="Other">Autre</span></label></div>
+      <p class="fld__err" id="d-ptype-err" role="alert"></p>
+    </fieldset>
+    <fieldset class="wiz__pane" data-pane="2" hidden>
+      <legend class="h2" data-en="Tell us more">Dites-nous en plus</legend>
+      <p class="fld__label" data-en="Estimated budget (optional)">Budget estimé (facultatif)</p>
+      <div class="opts opts--two"><label class="opt opt--two"><input type="radio" name="budget" value="0"><span><strong data-en="Under 5 million FCFA">Moins de 5 millions FCFA</strong><small data-en="Small project, partial renovation">Petit projet, rénovation partielle</small></span></label><label class="opt opt--two"><input type="radio" name="budget" value="1"><span><strong data-en="5 to 15 million FCFA">5 à 15 millions FCFA</strong><small data-en="Individual house, apartment">Maison individuelle, appartement</small></span></label><label class="opt opt--two"><input type="radio" name="budget" value="2"><span><strong data-en="15 to 50 million FCFA">15 à 50 millions FCFA</strong><small data-en="High-end villa, building">Villa haut de gamme, immeuble</small></span></label><label class="opt opt--two"><input type="radio" name="budget" value="3"><span><strong data-en="Over 50 million FCFA">Plus de 50 millions FCFA</strong><small data-en="Large commercial project, complex">Grand projet commercial, complexe</small></span></label></div>
+      <div class="fld"><label for="d-tl"><span data-en="Desired start">Démarrage souhaité</span></label><select id="d-tl" name="timeline"><option value="" data-en="Not decided">Pas encore défini</option><option value="0" data-en="As soon as possible">Dès que possible</option><option value="1" data-en="Within 3 months">Dans 3 mois</option><option value="2" data-en="Within 6 months">Dans 6 mois</option><option value="3" data-en="In a year or more">Dans un an ou plus</option></select></div>
+      <div class="fld"><label for="d-desc"><span data-en="Project description">Description du projet</span> <abbr title="obligatoire" data-en-title="required">*</abbr></label>
+        <textarea id="d-desc" name="desc" rows="5" required placeholder="Surface souhaitée, nombre de pièces, style, contraintes particulières" data-en-placeholder="Desired area, number of rooms, style, special constraints"></textarea>
+        <p class="fld__err" id="d-desc-err" role="alert"></p></div>
+    </fieldset>
+    <fieldset class="wiz__pane" data-pane="3" hidden>
+      <legend class="h2" data-en="How can we reach you?">Comment vous joindre ?</legend>
+      <div class="fld"><label for="d-name"><span data-en="Full name">Nom complet</span> <abbr title="obligatoire" data-en-title="required">*</abbr></label><input id="d-name" name="name" type="text" required autocomplete="name"><p class="fld__err" id="d-name-err" role="alert"></p></div>
+      <div class="fld-row">
+        <div class="fld"><label for="d-phone"><span data-en="Phone or WhatsApp">Téléphone ou WhatsApp</span> <abbr title="obligatoire" data-en-title="required">*</abbr></label><input id="d-phone" name="phone" type="tel" required autocomplete="tel"><p class="fld__err" id="d-phone-err" role="alert"></p></div>
+        <div class="fld"><label for="d-email"><span data-en="Email">Email</span></label><input id="d-email" name="email" type="email" autocomplete="email"><p class="fld__err" id="d-email-err" role="alert"></p></div>
+      </div>
+      <div class="fld"><label for="d-city"><span data-en="Project city or area">Ville ou localité du projet</span> <abbr title="obligatoire" data-en-title="required">*</abbr></label><input id="d-city" name="city" type="text" required autocomplete="address-level2"><p class="fld__err" id="d-city-err" role="alert"></p></div>
+    </fieldset>
+    <div class="wiz__nav">
+      <button class="btn btn--line" type="button" id="wPrev" hidden><span data-en="Back">Retour</span></button>
+      <button class="btn btn--accent" type="button" id="wNext"><span data-en="Continue">Continuer</span><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></button>
+      <button class="btn btn--accent" type="submit" id="wSend" hidden><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg><span data-en="Send on WhatsApp">Envoyer sur WhatsApp</span></button>
     </div>
-    <div class="w-sep" id="sep1"></div>
-    <div class="w-step" data-step="2">
-      <div class="w-num">2</div>
-      <p class="w-lbl" data-i18n="step2">Détails</p>
-    </div>
-    <div class="w-sep" id="sep2"></div>
-    <div class="w-step" data-step="3">
-      <div class="w-num">3</div>
-      <p class="w-lbl" data-i18n="step3">Contact</p>
-    </div>
+  </form>
+  <div class="wiz__ok" id="wOk" hidden tabindex="-1">
+    <h2 class="h2" data-en="Your request is ready">Votre demande est prête</h2>
+    <p data-en="WhatsApp has opened with your message. Press send there to finish. If nothing opened, use the button below.">WhatsApp s'est ouvert avec votre message. Appuyez sur envoyer pour terminer. Si rien ne s'est ouvert, utilisez le bouton ci-dessous.</p>
+    <p><a class="btn btn--accent" id="wRetry" href="#" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg><span data-en="Open WhatsApp">Ouvrir WhatsApp</span></a></p>
   </div>
-
-  <!-- Step 1 — Project type -->
-  <div class="w-panel active" id="panel1">
-    <h2 class="w-title" data-i18n="s1_title">Quel type de projet ?</h2>
-    <p class="w-sub" data-i18n="s1_sub">Sélectionnez la nature de votre projet.</p>
-    <div class="type-grid">
-      <div class="type-card" data-type="Architecture"><i class="fas fa-drafting-compass"></i><p data-i18n="t1">Architecture</p></div>
-      <div class="type-card" data-type="Construction Écologique"><i class="fas fa-leaf"></i><p data-i18n="t2">Construction Écologique</p></div>
-      <div class="type-card" data-type="Architecture Intérieure"><i class="fas fa-couch"></i><p data-i18n="t3">Architecture Intérieure</p></div>
-      <div class="type-card" data-type="Ingénierie BTP"><i class="fas fa-hard-hat"></i><p data-i18n="t4">Ingénierie BTP</p></div>
-      <div class="type-card" data-type="Finitions & Décoration"><i class="fas fa-paint-brush"></i><p data-i18n="t5">Finitions &amp; Décoration</p></div>
-      <div class="type-card" data-type="Art Éco & Upcycling"><i class="fas fa-recycle"></i><p data-i18n="t6">Art Éco &amp; Upcycling</p></div>
-      <div class="type-card" data-type="Location Matériaux"><i class="fas fa-truck"></i><p data-i18n="t7">Location Matériaux</p></div>
-      <div class="type-card" data-type="Finitions ERP"><i class="fas fa-building"></i><p data-i18n="t8">Finitions ERP</p></div>
-      <div class="type-card" data-type="Travaux & Systèmes"><i class="fas fa-tools"></i><p data-i18n="t9">Travaux &amp; Systèmes</p></div>
-      <div class="type-card" data-type="Autre"><i class="fas fa-ellipsis-h"></i><p data-i18n="t10">Autre</p></div>
+</div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <img class="brand__img brand__img--light" src="assets/logo.png" width="600" height="230" alt="ARCHIRAM BUILDING" loading="lazy">
+      <img class="brand__img brand__img--dark" src="assets/logo-on-dark.png" width="600" height="230" alt="" aria-hidden="true" loading="lazy">
+      <p data-en="Architecture, construction, interiors and technical systems in Lomé.">Architecture, construction, aménagement et systèmes techniques à Lomé.</p>
     </div>
-    <div class="w-nav">
-      <span></span>
-      <button class="btn btn-primary" id="next1" data-i18n="btn_next" disabled>Continuer</button>
-    </div>
-  </div>
-
-  <!-- Step 2 — Details -->
-  <div class="w-panel" id="panel2">
-    <h2 class="w-title" data-i18n="s2_title">Détails du projet</h2>
-    <p class="w-sub" data-i18n="s2_sub">Aidez-nous à mieux comprendre votre besoin.</p>
-
-    <p class="sec-tag" style="margin-bottom:1rem" data-i18n="budget_title">Quel est votre budget estimé ?</p>
-    <div class="budget-grid">
-      <div class="budget-card" data-budget="< 5M FCFA">
-        <p class="bc-price" data-i18n="b1_price">&lt; 5 000 000 FCFA</p>
-        <p class="bc-desc" data-i18n="b1_desc">Petit projet / Rénovation partielle</p>
-      </div>
-      <div class="budget-card" data-budget="5M-15M FCFA">
-        <p class="bc-price" data-i18n="b2_price">5M – 15M FCFA</p>
-        <p class="bc-desc" data-i18n="b2_desc">Maison individuelle / Appartement</p>
-      </div>
-      <div class="budget-card" data-budget="15M-50M FCFA">
-        <p class="bc-price" data-i18n="b3_price">15M – 50M FCFA</p>
-        <p class="bc-desc" data-i18n="b3_desc">Villa haut de gamme / Immeuble</p>
-      </div>
-      <div class="budget-card" data-budget="> 50M FCFA">
-        <p class="bc-price" data-i18n="b4_price">&gt; 50M FCFA</p>
-        <p class="bc-desc" data-i18n="b4_desc">Grand projet commercial / Complexe</p>
-      </div>
-    </div>
-
-    <div class="form-group" style="margin-top:1.5rem">
-      <label data-i18n="timeline_lbl">Délai souhaité de démarrage</label>
-      <select id="f-timeline">
-        <option value="Immédiatement" data-i18n="tl1">Immédiatement</option>
-        <option value="Dans 3 mois" data-i18n="tl2">Dans 3 mois</option>
-        <option value="Dans 6 mois" data-i18n="tl3">Dans 6 mois</option>
-        <option value="Dans 1 an et +" data-i18n="tl4">Dans 1 an et +</option>
-      </select>
-    </div>
-
-    <div class="form-group" style="margin-top:1.25rem">
-      <label for="f-desc" data-i18n="desc_lbl">Description du projet *</label>
-      <textarea id="f-desc" rows="5" placeholder="Décrivez votre projet..." data-i18n-ph="desc_ph"></textarea>
-    </div>
-
-    <div class="w-nav">
-      <button class="btn btn-ghost" id="prev2" onclick="goStep(1)" style="color:var(--text-2);border-color:var(--border)" data-i18n="btn_prev">Retour</button>
-      <button class="btn btn-primary" id="next2" data-i18n="btn_next">Continuer</button>
+    <div><h2 class="foot__h" data-en="Pages">Pages</h2><ul class="foot__list"><li><a href="index.html" data-en="Home">Accueil</a></li><li><a href="services.html" data-en="Services">Services</a></li><li><a href="projects.html" data-en="Projects">Réalisations</a></li><li><a href="about.html" data-en="About">À propos</a></li><li><a href="contact.html" data-en="Contact">Contact</a></li><li><a href="devis.html" data-en="Free quote">Devis gratuit</a></li></ul></div>
+    <div><h2 class="foot__h" data-en="Services">Services</h2><ul class="foot__list"><li><a href="services.html#concevoir" data-en="Design and study">Concevoir et étudier</a></li><li><a href="services.html#construire" data-en="Build">Construire</a></li><li><a href="services.html#amenager" data-en="Fit out and decorate">Aménager et décorer</a></li><li><a href="services.html#equiper" data-en="Equip">Équiper</a></li></ul></div>
+    <div>
+      <h2 class="foot__h">Contact</h2>
+      <ul class="foot__list">
+        <li><a href="https://wa.me/22898067744" rel="noopener">+228 98 06 77 44</a></li>
+        <li><a href="mailto:binaeltoudeka@gmail.com">binaeltoudeka@gmail.com</a></li>
+        <li><a href="mailto:archi.hiram@outlook.fr">archi.hiram@outlook.fr</a></li>
+        <li><a href="https://instagram.com/alabuilding.tg" rel="noopener" target="_blank">@alabuilding.tg</a></li>
+        <li>Avedji Wessomé, Lomé, Togo</li>
+      </ul>
     </div>
   </div>
-
-  <!-- Step 3 — Contact -->
-  <div class="w-panel" id="panel3">
-    <h2 class="w-title" data-i18n="s3_title">Vos coordonnées</h2>
-    <p class="w-sub" data-i18n="s3_sub">Comment pouvons-nous vous joindre ?</p>
-
-    <div class="contact-form" style="display:flex;flex-direction:column;gap:1.25rem">
-      <div class="form-row">
-        <div class="form-group">
-          <label for="f-name" data-i18n="f_name">Nom complet *</label>
-          <input type="text" id="f-name" placeholder="Votre nom" autocomplete="name">
-        </div>
-        <div class="form-group">
-          <label for="f-phone" data-i18n="f_phone">Téléphone / WhatsApp *</label>
-          <input type="tel" id="f-phone" placeholder="+228 XX XX XX XX" autocomplete="tel">
-        </div>
-      </div>
-      <div class="form-row">
-        <div class="form-group">
-          <label for="f-email" data-i18n="f_email">Email</label>
-          <input type="email" id="f-email" placeholder="votre@email.com" autocomplete="email">
-        </div>
-        <div class="form-group">
-          <label for="f-city" data-i18n="f_city">Ville / Localité *</label>
-          <input type="text" id="f-city" placeholder="Lomé, Togo">
-        </div>
-      </div>
-    </div>
-
-    <div class="w-nav">
-      <button class="btn btn-ghost" onclick="goStep(2)" style="color:var(--text-2);border-color:var(--border)" data-i18n="btn_prev">Retour</button>
-      <button class="btn btn-primary" id="submitDevis" data-i18n="btn_submit">Envoyer ma demande <i class="fab fa-whatsapp"></i></button>
-    </div>
-  </div>
-
-  <!-- Success -->
-  <div class="w-success" id="wSuccess">
-    <div class="w-success-icon"><i class="fab fa-whatsapp"></i></div>
-    <h2 data-i18n="ok_title">Demande envoyée !</h2>
-    <p data-i18n="ok_sub">Votre demande de devis a bien été transmise. Notre équipe vous contactera dans les 48 heures.</p>
-    <a href="index.html" class="btn btn-primary" style="margin-top:2rem;display:inline-flex">Retour à l'accueil</a>
-  </div>
-</div>
-
-<!-- Footer -->
-<footer id="footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <p class="footer-logo"><img src="assets/LOGO Archi.png" alt="ARCHIRAM BUILDING"></p>
-        <p class="footer-tag">Architecture. Construction. Excellence.</p>
-        <p class="footer-addr">Avedji Wessomé, Lomé, Togo</p>
-      </div>
-      <div class="footer-col">
-        <p class="footer-heading">Navigation</p>
-        <ul>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="projects.html">Projets</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <p class="footer-heading">Services</p>
-        <ul>
-          <li><a href="devis.html">Architecture</a></li>
-          <li><a href="devis.html">Construction Écologique</a></li>
-          <li><a href="devis.html">Ingénierie BTP</a></li>
-          <li><a href="devis.html">Art Éco &amp; Upcycling</a></li>
-          <li><a href="devis.html">Location Matériaux</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <p class="footer-heading">Contact</p>
-        <a href="https://wa.me/22898067744" class="footer-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> +228 98 06 77 44</a>
-        <a href="mailto:binaeltoudeka@gmail.com" class="footer-email">binaeltoudeka@gmail.com</a>
-        <a href="mailto:archi.hiram@outlook.fr" class="footer-email">archi.hiram@outlook.fr</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>© 2026 ARCHIRAM BUILDING – Archiram Link Africa. Tous droits réservés.</p>
-      <div class="footer-links">
-        <a href="politique-confidentialite.html">Politique de confidentialité</a>
-      </div>
-      <div class="footer-social">
-        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-      </div>
-    </div>
+  <div class="wrap foot__legal">
+    <p>© 2026 ARCHIRAM BUILDING, Archiram Link Africa. <span data-en="All rights reserved.">Tous droits réservés.</span></p>
+    <a href="politique-confidentialite.html" data-en="Privacy policy">Politique de confidentialité</a>
   </div>
 </footer>
-
-<a href="https://wa.me/22898067744?text=Bonjour%20ARCHIRAM%20BUILDING%2C%20je%20souhaite%20un%20devis." class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
-  <i class="fab fa-whatsapp"></i>
-  <span class="wa-tip">Discutons sur WhatsApp</span>
-</a>
-<button id="back-top" aria-label="Retour en haut"><i class="fas fa-arrow-up"></i></button>
-
-<script src="script.js"></script>
-<script>
-/* ── Wizard state ── */
-let step = 1;
-let selected = { type: '', budget: '', timeline: '' };
-
-function goStep(n) {
-  document.querySelectorAll('.w-panel').forEach((p, i) => p.classList.toggle('active', i + 1 === n));
-  document.querySelectorAll('.w-step').forEach((s, i) => {
-    s.classList.toggle('active', i + 1 === n);
-    s.classList.toggle('done', i + 1 < n);
-  });
-  document.getElementById('sep1').classList.toggle('done', n > 1);
-  document.getElementById('sep2').classList.toggle('done', n > 2);
-  step = n;
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}
-
-/* ── Step 1: type selection ── */
-document.querySelectorAll('.type-card').forEach(card => {
-  card.addEventListener('click', () => {
-    document.querySelectorAll('.type-card').forEach(c => c.classList.remove('sel'));
-    card.classList.add('sel');
-    selected.type = card.dataset.type;
-    document.getElementById('next1').disabled = false;
-    document.getElementById('next1').removeAttribute('disabled');
-  });
-});
-document.getElementById('next1').addEventListener('click', () => {
-  if (!selected.type) return;
-  goStep(2);
-});
-
-/* ── Step 2: budget + details ── */
-document.querySelectorAll('.budget-card').forEach(card => {
-  card.addEventListener('click', () => {
-    document.querySelectorAll('.budget-card').forEach(c => c.classList.remove('sel'));
-    card.classList.add('sel');
-    selected.budget = card.dataset.budget;
-  });
-});
-document.getElementById('next2').addEventListener('click', () => {
-  const desc = document.getElementById('f-desc').value.trim();
-  if (!desc) {
-    document.getElementById('f-desc').focus();
-    document.getElementById('f-desc').style.borderColor = 'var(--gold)';
-    return;
-  }
-  selected.timeline = document.getElementById('f-timeline').value;
-  selected.desc = desc;
-  goStep(3);
-});
-
-/* ── Step 3: submit ── */
-document.getElementById('submitDevis').addEventListener('click', () => {
-  const lang = localStorage.getItem('ala-lang') || 'fr';
-  const name  = document.getElementById('f-name').value.trim();
-  const phone = document.getElementById('f-phone').value.trim();
-  const email = document.getElementById('f-email').value.trim();
-  const city  = document.getElementById('f-city').value.trim();
-
-  if (!name || !phone || !city) {
-    alert(lang === 'fr' ? 'Veuillez remplir tous les champs obligatoires (*).' : 'Please fill in all required fields (*).');
-    return;
-  }
-
-  const msg = lang === 'fr'
-    ? `🏗️ *Demande de Devis — ARCHIRAM BUILDING*\n\n📋 *Projet:* ${selected.type}\n💰 *Budget:* ${selected.budget || 'Non précisé'}\n🗓️ *Délai:* ${selected.timeline}\n\n📝 *Description:*\n${selected.desc}\n\n👤 *Contact:*\nNom: ${name}\nTél: ${phone}${email ? '\nEmail: ' + email : ''}\nVille: ${city}`
-    : `🏗️ *Quote Request — ARCHIRAM BUILDING*\n\n📋 *Project:* ${selected.type}\n💰 *Budget:* ${selected.budget || 'Not specified'}\n🗓️ *Timeline:* ${selected.timeline}\n\n📝 *Description:*\n${selected.desc}\n\n👤 *Contact:*\nName: ${name}\nPhone: ${phone}${email ? '\nEmail: ' + email : ''}\nCity: ${city}`;
-
-  window.open(`https://wa.me/22898067744?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
-
-  // Show success
-  document.getElementById('panel3').classList.remove('active');
-  document.getElementById('wSteps').style.display = 'none';
-  document.getElementById('wSuccess').classList.add('show');
-});
-</script>
+<a class="wa" href="https://wa.me/22898067744" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg><span data-en="Chat on WhatsApp">Écrire sur WhatsApp</span></a>
+<script src="script.js" defer></script>
 </body>
 </html>

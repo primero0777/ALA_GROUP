@@ -1,13 +1,13 @@
 {
   "name": "ARCHIRAM BUILDING",
   "short_name": "ARCHIRAM",
-  "description": "Architecture, Construction & Design intérieur — Lomé, Togo",
+  "description": "Architecture, construction et aménagement à Lomé, Togo",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#141414",
-  "theme_color": "#141414",
+  "background_color": "#F1F2EE",
+  "theme_color": "#17352F",
   "icons": [
-    { "src": "assets/LOGO Archi.png", "sizes": "any", "type": "image/png" },
-    { "src": "assets/LOGO Archi.png", "sizes": "any", "type": "image/png" }
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
   ]
 }
