@@ -219,3 +219,18 @@
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
   els.forEach(function (el) { io.observe(el); });
 })();
+
+/* Mobile : langue et thème passent dans le menu */
+(function () {
+  var nav = document.querySelector('.nav'), tools = document.querySelector('.top__tools');
+  var lang = document.getElementById('langBtn'), theme = document.getElementById('themeBtn'), cta = document.querySelector('.top__cta');
+  if (!nav || !tools || !lang || !theme) return;
+  var box = document.createElement('div'); box.className = 'nav__prefs'; nav.appendChild(box);
+  var mq = window.matchMedia('(max-width: 960px)');
+  function place() {
+    if (mq.matches) { box.appendChild(lang); box.appendChild(theme); }
+    else { tools.insertBefore(theme, cta || tools.lastElementChild); tools.insertBefore(lang, theme); }
+  }
+  place();
+  if (mq.addEventListener) mq.addEventListener('change', place); else mq.addListener(place);
+})();
