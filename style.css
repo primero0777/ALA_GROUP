@@ -447,3 +447,23 @@ figure img, .gal__b, .gal__b img, .sheet img, .trio img, .split img { border-rad
 .cv > div { border-top: 1px solid var(--line); border-bottom: 0; grid-template-columns: 8.5rem minmax(0, 1fr); }
 @media (max-width: 960px) { .dir { grid-template-columns: minmax(0, 1fr); } .dir__ph { max-width: 300px; } .cv { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 560px) { .cv > div { grid-template-columns: minmax(0, 1fr); } }
+
+/* Logo : marque seule + nom en texte */
+.brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; }
+.brand__img, .brand__img--light, .brand__img--dark { display: block !important; height: 52px; width: auto; }
+.brand__t { display: grid; line-height: 1; }
+.brand__t b { font: 700 1.2rem/1 var(--display); letter-spacing: .04em; }
+.brand__t small { font: 500 .72rem/1 var(--text); letter-spacing: .42em; margin-top: .3rem; color: var(--ink-2); }
+.foot__brand { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: .8rem; row-gap: 1rem; align-content: start; }
+.foot__brand p { grid-column: 1 / -1; }
+.foot__brand .brand__img { height: 52px; }
+.foot__brand .brand__t b { color: var(--band-ink); }
+.foot__brand .brand__t small { color: rgba(241, 242, 238, .7); }
+@media (max-width: 420px) { .brand__img { height: 38px; } .brand__t b { font-size: 1.05rem; } }
+
+/* Langue et thème dans le menu mobile */
+.nav__prefs { display: none; }
+@media (max-width: 960px) {
+  .nav__prefs { display: flex; gap: .75rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+  .nav__prefs .tool { min-width: 3.25rem; height: 3.25rem; font-size: 1rem; }
+}
