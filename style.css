@@ -408,3 +408,42 @@ figure img, .gal__b, .gal__b img, .sheet img, .trio img, .split img { border-rad
   .steps__i:hover { transform: translateY(-4px); }
   html { scroll-behavior: smooth; }
 }
+
+/* Corrections d'audit */
+.wa { background: #0F6133; }
+.wa:hover { background: #0B4D28; }
+@media (max-width: 700px) { .foot__list a, .foot__legal a { display: inline-block; padding-block: .6rem; } }
+
+/* Direction */
+.lead-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+.lead-grid .lead { max-width: 44ch; margin-bottom: 1rem; }
+.lead-grid .prose p + p { margin-top: 1rem; }
+.cv { display: grid; border-top: 1px solid var(--line); }
+.cv > div { display: grid; grid-template-columns: 11rem 1fr; gap: 1.25rem; padding-block: 1.15rem; border-bottom: 1px solid var(--line); }
+.cv dt { color: var(--ink-2); font-size: .9375rem; }
+.cv dd { display: grid; gap: .2rem; }
+.cv dd span { color: var(--ink-2); font-size: .96875rem; }
+.tags { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 2.5rem; }
+.tags li { padding: .5rem 1rem; border: 1px solid var(--glass-line); border-radius: 999px; background: var(--glass); box-shadow: var(--glass-shadow); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); font-size: .9375rem; font-weight: 500; }
+@media (max-width: 960px) { .lead-grid { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .cv > div { grid-template-columns: 1fr; gap: .25rem; } }
+.lead-grid > * { min-width: 0; }
+.lead-grid .h2 { margin-bottom: 1.25rem; }
+@media (max-width: 960px) { .lead-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .cv > div { grid-template-columns: minmax(0, 1fr); } }
+
+/* Le flou de l'en-tête passe par un pseudo-élément : un backdrop-filter sur .top casserait le menu mobile (position fixed) */
+.top { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.top::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--glass); -webkit-backdrop-filter: blur(18px) saturate(170%); backdrop-filter: blur(18px) saturate(170%); }
+
+.dir { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); align-items: end; }
+.dir > * { min-width: 0; }
+.dir__ph { background: var(--band); border-radius: 20px 20px 0 0; padding: 1.5rem 1.5rem 0; align-self: end; line-height: 0; overflow: hidden; }
+.dir__ph img { width: 100%; height: auto; display: block; border-radius: 0; }
+.dir .h2 { margin-bottom: 1.25rem; }
+.dir .lead { max-width: 44ch; margin-bottom: 1rem; }
+.dir .prose p + p { margin-top: 1rem; }
+.cv { margin-top: 3rem; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(2rem, 6vw, 5rem); border-top: 0; }
+.cv > div { border-top: 1px solid var(--line); border-bottom: 0; grid-template-columns: 8.5rem minmax(0, 1fr); }
+@media (max-width: 960px) { .dir { grid-template-columns: minmax(0, 1fr); } .dir__ph { max-width: 300px; } .cv { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .cv > div { grid-template-columns: minmax(0, 1fr); } }
