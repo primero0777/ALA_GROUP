@@ -408,3 +408,8 @@ figure img, .gal__b, .gal__b img, .sheet img, .trio img, .split img { border-rad
   .steps__i:hover { transform: translateY(-4px); }
   html { scroll-behavior: smooth; }
 }
+
+/* Corrections d'audit */
+.wa { background: #0F6133; }
+.wa:hover { background: #0B4D28; }
+@media (max-width: 700px) { .foot__list a, .foot__legal a { display: inline-block; padding-block: .6rem; } }
